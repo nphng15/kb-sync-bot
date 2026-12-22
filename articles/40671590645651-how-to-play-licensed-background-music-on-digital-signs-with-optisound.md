@@ -59,13 +59,15 @@ Premium stations are marked with a small lock icon.
 
 ## Setting Up an OptiSound Add-On
 
-To subscribe to OptiSound, go to the **SubscriptionPlan** option in the main menu. Scroll down until you see **OptiSound Music**.
+To subscribe to OptiSound, go to the **Subscription Plan** option in the main menu. Scroll down until you see **OptiSound Music**.
 
 You'll have the option to begin a 14-Day Free Trial. This will default to the Standard plan. Your current plan is shown next to the add-on name.
 
 ![OptiSound Music add-on card showing the Standard plan badge and the zone license count](https://support.optisigns.com/hc/article_attachments/56424370040595)
 
-> **NOTE**Starting a trial creates a **Default Location** and a **Default Zone** with no address. If upgrading to Pro, you must add an address to your Location.
+> **NOTE**
+>
+> Starting a trial creates a **Default Location** and a **Default Zone** with no address. If upgrading to Pro, you must add an address to your Location.
 
 To manage where your music plays, click **Manage Zones**. This opens the **Locations** page in the **OptiSound** tab.
 

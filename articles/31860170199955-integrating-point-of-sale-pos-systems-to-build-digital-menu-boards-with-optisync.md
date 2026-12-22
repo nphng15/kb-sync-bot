@@ -32,7 +32,9 @@ With OptiSync, we can link APIs to the OptiSigns portal and push the data to scr
 
 This article will focus on these POS specific wrinkles, and the process of mapping POS data to assets and pushing them to screens.
 
-> **IMPORTANT**In order to integrate a POS system, you'll need to first set up an API Gateway request. A complete guide for how to do that can be found [here](https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync).
+> **IMPORTANT**
+>
+> In order to integrate a POS system, you'll need to first set up an API Gateway request. A complete guide for how to do that can be found [here](https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync).
 
 ### Get API Endpoint URL and Set Up API Request DataSource
 
@@ -61,7 +63,7 @@ To get started, find the screen you wish to edit.
 
 ![edit screen](https://support.optisigns.com/hc/article_attachments/31893086724755)
 
-Click **Advanced→More→Device Additional Attributes.**
+Click **Advanced → More → Device Additional Attributes.**
 
 ![device additional attributes on edit screen](https://support.optisigns.com/hc/article_attachments/31893080684563)
 
@@ -75,7 +77,7 @@ In this example, we'll pretend the parameter you are changing is called "merchan
 
 Now, go back to the API request config page. Substitute the merchantID in the API endpoint with the Key name you previously defined.
 
-#### clover url request
+![clover url request](https://support.optisigns.com/hc/article_attachments/31893086738707)
 
 When the API request is triggered on the device, it will take the value from the device and substitute it at runtime. For each screen, you'll want to perform these same steps, keeping the Key name the same while changing the Value. This will allow you to push different data to different screens off a single API Request.
 
@@ -181,9 +183,11 @@ By creating text and dragging data points to it, we can create a menu item like 
 
 This was created by finding data points from the API and dragging them into the desired text boxes. In this case, we only wish to display the "name" and "price," so those values were what we dragged into a blank or existing text box.
 
-If your numbers need extra formatting, click on the number, then hit **Settings.![](https://support.optisigns.com/hc/article_attachments/32077278901139)**
+If your numbers need extra formatting, click on the number, then hit **Settings.**
 
-Click **Advanced Options →"Display Format"** and choose **"Number,"** then click **"Number Format"** and select the formatting you'd like. This will allow you to add dollar signs to your prices, with other options.
+**![](https://support.optisigns.com/hc/article_attachments/32077278901139)**
+
+Click **Advanced Options → "Display Format"** and choose **"Number,"** then click **"Number Format"** and select the formatting you'd like. This will allow you to add dollar signs to your prices, with other options.
 
 ![ShareX_q0ybaobi0E.png](https://support.optisigns.com/hc/article_attachments/32060268867859)
 

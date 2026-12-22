@@ -32,7 +32,9 @@ Last line is to reboot the device.
 
 ![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4411743744787)
 
-**That's it! You're ready to go.Note:** To download and install the network manager, you will need internet connection first. Please consider have it connected to a wired network or another normal WiFi network first to get it setup.
+**That's it! You're ready to go.**
+
+**Note:** To download and install the network manager, you will need internet connection first. Please consider have it connected to a wired network or another normal WiFi network first to get it setup.
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 

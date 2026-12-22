@@ -91,7 +91,9 @@ Click **Advanced** for more options:
 - **Continue Playing Content in Playlist** - On by default. In a Playlist, the app picks up where it left off each time it comes around, instead of starting again from the first post.
 - **Show QR Code** - Turn this on to show a QR code linking to each post.
 
-> **NOTE**For hashtags, the app shows a mix of top posts and recent posts from the last 24 hours. Posts older than 24-48 hours may not appear unless they're among Instagram's top posts for that hashtag.
+> **NOTE**
+>
+> For hashtags, the app shows a mix of top posts and recent posts from the last 24 hours. Posts older than 24-48 hours may not appear unless they're among Instagram's top posts for that hashtag.
 
 Now hit **Save**. You'll have created an Instagram Business app, and it will appear in your **Files/Assets**. It may take a few seconds for the app to fetch your posts.
 

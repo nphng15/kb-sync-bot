@@ -20,8 +20,6 @@ Note: To test and confirm your external communication(RS-232) connection and con
 
 ![](https://support.optisigns.com/hc/article_attachments/17344754633875)
 
-##
-
 ## Let's jump in and get started:
 
 **1. Setup: Enable RS232 logging**
@@ -43,7 +41,9 @@ If for some reason, you don't want real-time data (i.e. to reduce network usage 
 
 **2. Enable data collection on IoT sensors add-on**
 
-If you are using IoT sensors, you can set it up to collect the event data within the IoT Sensor Add-on. Simply tick the "Send Data" checkbox, it will start to track the event data.  **![](https://support.optisigns.com/hc/article_attachments/17351908243987)3. Data collection with advanced scheduling**
+If you are using IoT sensors, you can set it up to collect the event data within the IoT Sensor Add-on. Simply tick the "Send Data" checkbox, it will start to track the event data.  **![](https://support.optisigns.com/hc/article_attachments/17351908243987)**
+
+**3. Data collection with advanced scheduling**
 
 If you are using advanced scheduling to control you TV or other devices supporting RS232, the event data collection is enabled by default if you choose the "RS232 Commands" type. You can configure and send multiple commands together, the commands will be sent to the target device one after anther with small latency. If the target devices are responding with confirmation, the response will be logged as well.
 

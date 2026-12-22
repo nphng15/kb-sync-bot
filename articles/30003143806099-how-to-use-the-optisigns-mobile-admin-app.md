@@ -22,11 +22,13 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/30003143806099-How-
 
 To use the Mobile Admin App, first you'll need to acquire it.
 
-You can find the **OptiSigns Admin**app on the [**Google Play**](https://play.google.com/store/apps/details?id=com.optisigns.controller&hl=en_US)store or [**Apple App Store**](https://apps.apple.com/us/app/optisigns-admin/id1574826252). Download and install it on your mobile device of choice, then proceed with the rest of this guide. You can also download it by scanning the QR code on the WiFi screen of your device.
+You can find the **OptiSigns Admin**app on the [**Google Play**](https://play.google.com/store/apps/details?id=com.optisigns.controller&hl=en_US) store or [**Apple App Store**](https://apps.apple.com/us/app/optisigns-admin/id1574826252). Download and install it on your mobile device of choice, then proceed with the rest of this guide. You can also download it by scanning the QR code on the WiFi screen of your device.
 
 ## 2. Setting Up WiFi
 
-> **NOTE**WiFi setup and remote control features are only available for the [OptiSigns Android Player](https://www.amazon.com/OptiSigns-Android-Digital-Signage-Player/dp/B09LRF5KCJ?crid=2Z7ZDMBDCEXP4&dib=eyJ2IjoiMSJ9.SAxJnND3CWll_6sztko0G3JhAbdeZr4zxuWJdv3keNVGPGdxF6sW9fstWZNzXwHPn-B4dtJb2plmw95cI-3xl4o7NlbbYxLhYoR9APW6iAo.rQXaF-yYNN_pBcqtjb3Rn_JV89h0KaFRRdilW1nlUA8&dib_tag=se&keywords=OptiSigns+Android+Player&qid=1747841378&sprefix=optisigns+android+player%2Caps%2C109&sr=8-1), [Pro Player](https://www.amazon.com/OptiSigns-Pro-Digital-Signage-Player/dp/B0DXX7YS7M?crid=2H2DNQPEDIAP1&dib=eyJ2IjoiMSJ9.YdGPuMqNiZdZ9H4sJGaqPl6JzhSMQDygxic-QANvAK9fjmnI4_VsPcZ5o87R3dqB.JsG-mg76oPdLAiW8T0cRBS4zhiDkQ2bjxsydxGbRmO0&dib_tag=se&keywords=OptiSigns+Pro+Player&qid=1747841413&sprefix=optisigns+pro+player%2Caps%2C162&sr=8-1), or [ProMax Player](https://shop.optisigns.com/products/optisigns-promax-signage-player). An internet connection is required for the initial setup of the OptiSigns Digital Signage app.
+> **NOTE**
+>
+> WiFi setup and remote control features are only available for the [OptiSigns Android Player](https://www.amazon.com/OptiSigns-Android-Digital-Signage-Player/dp/B09LRF5KCJ?crid=2Z7ZDMBDCEXP4&dib=eyJ2IjoiMSJ9.SAxJnND3CWll_6sztko0G3JhAbdeZr4zxuWJdv3keNVGPGdxF6sW9fstWZNzXwHPn-B4dtJb2plmw95cI-3xl4o7NlbbYxLhYoR9APW6iAo.rQXaF-yYNN_pBcqtjb3Rn_JV89h0KaFRRdilW1nlUA8&dib_tag=se&keywords=OptiSigns+Android+Player&qid=1747841378&sprefix=optisigns+android+player%2Caps%2C109&sr=8-1), [Pro Player](https://www.amazon.com/OptiSigns-Pro-Digital-Signage-Player/dp/B0DXX7YS7M?crid=2H2DNQPEDIAP1&dib=eyJ2IjoiMSJ9.YdGPuMqNiZdZ9H4sJGaqPl6JzhSMQDygxic-QANvAK9fjmnI4_VsPcZ5o87R3dqB.JsG-mg76oPdLAiW8T0cRBS4zhiDkQ2bjxsydxGbRmO0&dib_tag=se&keywords=OptiSigns+Pro+Player&qid=1747841413&sprefix=optisigns+pro+player%2Caps%2C162&sr=8-1), or [ProMax Player](https://shop.optisigns.com/products/optisigns-promax-signage-player). An internet connection is required for the initial setup of the OptiSigns Digital Signage app.
 
 ### Steps to Set Up WiFi:
 
@@ -65,7 +67,9 @@ Once connected to the internet, your OptiSigns Android Player is ready for pairi
 
 For detailed instructions on each setting up and adding a screen, please visit [**this article.**](https://support.optisigns.com/hc/en-us/articles/360016374813)
 
-> **Note:**The Screen section on the OptiSigns Mobile App has some limitations. It cannot preview content before displaying it, and it doesn't have the scheduling features available in the web version.
+> **Note:**
+>
+> The Screen section on the OptiSigns Mobile App has some limitations. It cannot preview content before displaying it, and it doesn't have the scheduling features available in the web version.
 
 ## 4. Screen Management
 
@@ -73,7 +77,7 @@ Manage all screens paired with your account easily from the mobile app.
 
 #### Steps to Manage Your Screens:
 
-Tap the **Screenicon** on the bottom left navigation bar → Tap the **3Dots icon** →  Select **Edit, Move,** or **Delete**
+Tap the **Screen icon** on the bottom left navigation bar → Tap the **3 Dots icon** →  Select **Edit, Move,** or **Delete**
 
 [Video: Video](https://www.canva.com/design/DAGHSPNQv0w/ps5qqNAwnNjspOZ2ahUIcA/view?embed)
 
@@ -112,7 +116,7 @@ You can access the Media Section by tapping the **icon directly to the left of t
 
 ### 5.2 Managing Assets from Edit Screen
 
-In the **ScreenSection**, tap the **EditScreen** option. From there, you can manage your content:
+In the **Screen Section**, tap the **Edit Screen** option. From there, you can manage your content:
 
 ![Quick Assign in Edit Screen (Mobile App.png](https://support.optisigns.com/hc/article_attachments/31114929544595)
 
@@ -137,7 +141,7 @@ While you can upload and view all assets, creating various apps (Social Media, W
 
 ### 5.3 Changing Displayed Content from Edit Screen
 
-Navigate to the **Screens**tab → **Edit**the desired screen → choose "**Type**" and assign your desired asset/playlist/schedule
+Navigate to the **Screens**tab → **Edit** the desired screen → choose "**Type**" and assign your desired asset/playlist/schedule
 
 [Video: Video](https://www.canva.com/design/DAGKWMMyO0U/GjZxtK7ux5jbDDXqgkef7Q/view?embed)
 
@@ -169,7 +173,7 @@ Please tap the **3 Dot icon**, located to the right of the home button.
 
 #### To display a Playlist:
 
-Navigate to the **ScreenSection** → **Edit** the desired screen → choose **Type**, and assign your desired Playlist.
+Navigate to the **Screen Section** → **Edit** the desired screen → choose **Type**, and assign your desired Playlist.
 
 ## 7. Schedule Management
 

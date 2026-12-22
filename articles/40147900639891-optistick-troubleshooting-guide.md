@@ -130,15 +130,21 @@ If none of these work, contact our support team at [support@optisigns.com](mailt
 
 The OptiStick Player ships with a Remote Control. Which remote control you have depends on the version of your player, but they largely function the same with a few slight differences.
 
-**Gen 3 Remote:![gen 3 remote control](https://support.optisigns.com/hc/article_attachments/40147917443347)**
+**Gen 3 Remote:**
 
-> **NOTE**To pair or re-pair this remote, hold the **Back**and **Home**buttons.
+**![gen 3 remote control](https://support.optisigns.com/hc/article_attachments/40147917443347)**
+
+> **NOTE**
+>
+> To pair or re-pair this remote, hold the **Back**and **Home**buttons.
 
 **Gen 2 Remote:**
 
 ![gen 2 remote control](https://support.optisigns.com/hc/article_attachments/40147900615827)
 
-> **NOTE**To pair or re-pair this remote, hold the **Return**and **OK**buttons.
+> **NOTE**
+>
+> To pair or re-pair this remote, hold the **Return**and **OK**buttons.
 
 OptiSigns Players also support the [**Mobile Admin App**](https://support.optisigns.com/hc/en-us/articles/30003143806099-How-to-Use-the-OptiSigns-Mobile-Admin-App) as a Remote Control. This is our ***top recommendation,*** as not only does it function as a true remote control (allowing you to control your players from anywhere), but it has numerous other features as well.
 
@@ -187,7 +193,9 @@ For some reason, Android devices lead with Midway Island, in the middle of the P
 
 Now your device and schedule should sync properly.
 
-> **NOTE**These steps can be performed remotely using the **Mobile Admin App**or through **MDM Commands**. The OptiStick needs to be connected and online for these commands to go through.
+> **NOTE**
+>
+> These steps can be performed remotely using the **Mobile Admin App**or through **MDM Commands**. The OptiStick needs to be connected and online for these commands to go through.
 
 ### How to Factory Reset the OptiStick
 
@@ -219,7 +227,9 @@ The system will then boot into recovery mode. You can use the button to navigate
 
 ![boot mode wipe data option](https://support.optisigns.com/hc/article_attachments/40147900620563)
 
-Then choose **Factory data reset:![boot mode factory data reset option](https://support.optisigns.com/hc/article_attachments/40147917447443)**
+Then choose **Factory data reset:**
+
+**![boot mode factory data reset option](https://support.optisigns.com/hc/article_attachments/40147917447443)**
 
 Once the process is complete, you’ll see a **Data Wipe Complete** message at the bottom of the screen. From there, select **Reboot System Now** to finish.
 

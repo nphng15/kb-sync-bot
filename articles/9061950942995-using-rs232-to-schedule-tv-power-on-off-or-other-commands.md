@@ -4,7 +4,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/9061950942995-Using
 
 With OptiSigns, you can schedule TV Power On/Off using the advanced schedule feature. There are 2 ways you can do it with OptiSigns depending on what devices you are using.
 
-- If you are using a consumer-grade TV and an OptiStick, the TV Power On/Off is achieved through HDMI-CEC. See our [**Operational Schedule**](https://support.optisigns.com/hc/en-us/articles/28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232)article for more information.
+- If you are using a consumer-grade TV and an OptiStick, the TV Power On/Off is achieved through HDMI-CEC. See our [**Operational Schedule**](https://support.optisigns.com/hc/en-us/articles/28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232) article for more information.
 - If you are using a commercial-grade display, RS232 will be the option for you.
 
 In this article, we will walk through how to set up the external communication for RS232 and use it to control your commercial display power on/off. It consists of 3 steps at a high level.

@@ -30,7 +30,7 @@ To use the Google Calendar app, you'll need:
 
 > **NOTE**
 >
-> In order to display a Google Calendar, you'll need to grant OptiSigns certain permissions. See our [**Privacy Policy**](https://www.optisigns.com/privacy-policy)for what we do with those permissions.
+> In order to display a Google Calendar, you'll need to grant OptiSigns certain permissions. See our [**Privacy Policy**](https://www.optisigns.com/privacy-policy) for what we do with those permissions.
 
 ## Setting Up the Google Calendar App
 
@@ -70,13 +70,13 @@ Now, input the Calendar details:
 
 ![](https://support.optisigns.com/hc/article_attachments/46695246728467)
 
-- Hide Background Image:Show in what circumstances to hide the background image. Hide only in **Portrait**, only in **Landscape**, or in **All** situations.
+- Hide Background Image: Show in what circumstances to hide the background image. Hide only in **Portrait**, only in **Landscape**, or in **All** situations.
 - Background Image: Toggle between the Default background image, or choose a Custom one from your Assets. Selecting **Custom** will add the following option:
 
 ![](https://support.optisigns.com/hc/article_attachments/46695218710291)
 
 - Choose Photo: Choose the photo to use as the Background Image
-- Theme:Change between **Light Mode** or **Dark Mode**, or choose a Custom theme. If **Custom** is selected, the following option will appear:
+- Theme: Change between **Light Mode** or **Dark Mode**, or choose a Custom theme. If **Custom** is selected, the following option will appear:
 
 ![](https://support.optisigns.com/hc/article_attachments/46695246730899)
 

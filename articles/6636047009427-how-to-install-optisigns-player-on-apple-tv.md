@@ -23,7 +23,7 @@ If you need more features, please consider our **[Pre-Configured Android Stick]
 Search for OptiSigns on the Apple store.
 ![mceclip0.png](https://support.optisigns.com/hc/article_attachments/6635744215571)
 
-#### Go to the search and type in "optisigns" mceclip1.png
+#### Go to the search and type in "optisigns" ![mceclip1.png](https://support.optisigns.com/hc/article_attachments/6673870306707)
 
 Click "Get" the OptiSigns app
 

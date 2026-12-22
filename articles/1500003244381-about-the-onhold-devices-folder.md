@@ -39,7 +39,7 @@ Now, we’ll navigate back to the screen tab. Click any screen and hit the **“
 
 ![Move to OnHold Devices confirmation dialog, Move to OnHold button highlighted](https://support.optisigns.com/hc/article_attachments/55114753831699)
 
-Crucially, ***any content displaying on this screen will cease***. For all intents and purposes, hitting **Move to OnHold** and clicking throughhere will deactivate this screen completely. Pushing content to this screen will show this:
+Crucially, ***any content displaying on this screen will cease***. For all intents and purposes, hitting **Move to OnHold** and clicking through here will deactivate this screen completely. Pushing content to this screen will show this:
 
 ![Player screen reading Your Device is On Hold, with the portal's OnHold Devices folder inset](https://support.optisigns.com/hc/article_attachments/55114753833235)
 

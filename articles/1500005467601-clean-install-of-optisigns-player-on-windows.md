@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/1500005467601-Clean
 
 Performing a clean install of OptiSigns on Windows could help to resolve issues you experiencing.
 
-> **NOTE**Be sure your version of Windows is up-to-date before trying a clean install.
+> **NOTE**
+>
+> Be sure your version of Windows is up-to-date before trying a clean install.
 
 To perform a clean install first follow these steps to completely remove OptiSigns:
 

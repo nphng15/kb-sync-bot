@@ -87,7 +87,9 @@ Click **Advanced** for more options:
 
 Now hit **Save**. You'll have created an Instagram app, and it will appear in your **Files/Assets**. It may take a few seconds for the app to fetch your posts.
 
-> **TIP**Click **Preview** at the bottom of the app settings to see your wall in a new tab.
+> **TIP**
+>
+> Click **Preview** at the bottom of the app settings to see your wall in a new tab.
 
 ### Moderating Posts
 

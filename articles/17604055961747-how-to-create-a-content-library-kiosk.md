@@ -35,7 +35,9 @@ Here is a live example of a Content Library Kiosk:
 
 In this article, we'll show you how to create a Content Library Kiosk that turns waiting times into engaging, fun experiences, enhancing service quality.
 
-> **NOTE**Content Library Kiosks can only be created by subscribers on an **Engage** plan or above.
+> **NOTE**
+>
+> Content Library Kiosks can only be created by subscribers on an **Engage** plan or above.
 
 ## Creating a Content Library Kiosk
 
@@ -103,7 +105,9 @@ When you have signed your Screens, click **Complete**.
 
 ![](https://support.optisigns.com/hc/article_attachments/23696476280083)
 
-> **NOTE**The Content Library Kiosk feature is limited to **4 layers** of depth. As such, we do not recommend attempting to make kiosks of 5 layers or greater.
+> **NOTE**
+>
+> The Content Library Kiosk feature is limited to **4 layers** of depth. As such, we do not recommend attempting to make kiosks of 5 layers or greater.
 
 ## Quick Tip: Adding a Header to Individual Files
 

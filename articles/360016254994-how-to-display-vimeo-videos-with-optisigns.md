@@ -27,7 +27,9 @@ First, open the video you want to display on **vimeo.com**. Copy its address fro
 
 ![Vimeo video page with an arrow pointing to the video ID at the end of the vimeo.com URL](https://support.optisigns.com/hc/article_attachments/56378620575891)
 
-> **NOTE**The Vimeo app accepts **vimeo.com** video links, such as **https://vimeo.com/449787858**. Links from **player.vimeo.com**, showcases or folders aren't accepted, and the app shows **Please enter a valid Vimeo video URL**.
+> **NOTE**
+>
+> The Vimeo app accepts **vimeo.com** video links, such as **https://vimeo.com/449787858**. Links from **player.vimeo.com**, showcases or folders aren't accepted, and the app shows **Please enter a valid Vimeo video URL**.
 
 Next, go to the OptiSigns portal. Go to **Files/Assets** and select **Apps**.
 

@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/20425113117459-Navi
 
 ### Want to display captivating content? Our exclusive, extensive, and ever-growing template library covering various industries is here to optimize your screens in minutes!
 
-> Use CaseA bustling retail chain wants to streamline their in-store promotions to boost sales during the holiday season. By leveraging OptiSigns' library of prebuilt templates, they can quickly and efficiently create visually appealing digital signage that highlights special offers, festive greetings, and new arrivals, ensuring a consistent and professional look across all locations without the need for a dedicated design team. This allows the marketing department to focus on strategic planning while still delivering high-quality content that engages customers and drives sales.
+> Use Case
+>
+> A bustling retail chain wants to streamline their in-store promotions to boost sales during the holiday season. By leveraging OptiSigns' library of prebuilt templates, they can quickly and efficiently create visually appealing digital signage that highlights special offers, festive greetings, and new arrivals, ensuring a consistent and professional look across all locations without the need for a dedicated design team. This allows the marketing department to focus on strategic planning while still delivering high-quality content that engages customers and drives sales.
 
 **In this article:**
 
@@ -68,8 +70,6 @@ Once you're done customizing your template, click the **Save**icon. **Push to S
 You can also directly push this template to your screens or do so from the screens page. Follow [this guide](https://support.optisigns.com/hc/en-us/articles/18988049363859) to learn more about assigning content to your screens.
 
 ![Designer toolbar with Save highlighted; Push to Screens greyed out](https://support.optisigns.com/hc/article_attachments/55101441593235)
-
-##
 
 ## That's it!
 

@@ -53,7 +53,9 @@ To get started, open your OptiSigns Web Portal.
 
 Once there, navigate to the upper right corner of the screen, and hover over your account name.
 
-Hover over **More→ DataSources![](https://support.optisigns.com/hc/article_attachments/32427378791315)**
+Hover over **More → DataSources**
+
+**![](https://support.optisigns.com/hc/article_attachments/32427378791315)**
 
 You'll see the screen below.
 
@@ -121,7 +123,7 @@ Click the **Add Request** button, it will launch the window for you to configure
 - **Post-request -** An optional piece of code which modifies the data received from the request. For example, if the data you receive is not exactly how you want it displayed, you can write a bit of code to modify it according to your digital display needs.
 - **Enable Webhook -** Generates a webhook link and an associated token. This webhook can be used to notify us of a change in the data, which will refresh the API request and update your screens automatically.
 - **Enable this Request** - Set the status of the API request.
-- **Enable Static IP** -Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. With this checked, the request comes from one of these IPs, so you'll need to whitelist all of them: 34.86.106.137, 34.186.56.144, 35.245.240.237 and 136.70.141.166.
+- **Enable Static IP** - Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. With this checked, the request comes from one of these IPs, so you'll need to whitelist all of them: 34.86.106.137, 34.186.56.144, 35.245.240.237 and 136.70.141.166.
 
 To test the request, we'll need to configure the header. This is where the Keystore comes in. In the second box, type **Bearer {{apiKeystore.<<key>>}}**, where *Bearer* is the type of token and *{{apiKeystore.<<key>>}}* pulls the token stored in the Keystore. In this example, we'll use the name "clover" as referenced above.
 
@@ -145,7 +147,9 @@ Usually, the **Params** tab is used in conjunction with the Pre-request and Post
 To use pre- and post-request processing, some amount of Javascript knowledge is needed.
 
 > What is the Difference Between the Two?
+>
 > **Pre-request:** This is a code snippet normally set the context ***before*** the API request. This can be retrieving an authentication token from another API, or to change parameters to allow for more automation.
+>
 > **Post-request:** A piece of code to apply to the data ***received from*** the API request. This code can be used to modify the received data to change how it is displayed on your screens.
 
 The **Pre-request** tab is where you'll input code for pre-request processing.
@@ -178,7 +182,7 @@ To get started, find the screen you wish to edit.
 
 ![](https://support.optisigns.com/hc/article_attachments/32427362139411)
 
-Click **Advanced→More→Device Additional Attributes.**
+Click **Advanced → More → Device Additional Attributes.**
 
 ![](https://support.optisigns.com/hc/article_attachments/32427378848019)
 
@@ -192,7 +196,7 @@ In this example, we are maintaining the Clover merchantID here. The value inputt
 
 Now, go back to the API request config page. Substitute the merchantID in the API endpoint with the Key name you previously defined.
 
-####
+![](https://support.optisigns.com/hc/article_attachments/22917801932051)
 
 When the API call is triggered on the device, it will take the value from the device and substitute it at runtime. For each screen, you'll want to perform these same steps, keeping the Key name the same while changing the Value. This will allow you to push different data to different screens.
 

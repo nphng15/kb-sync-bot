@@ -55,7 +55,7 @@ This will generate a sample report. Click **Use My Own Data:**
 
 ![](https://support.optisigns.com/hc/article_attachments/48656942261523)
 
-You'll need to Authorize the account. Now, choose the **Sites,** then the **Tables**,select the **Search Type**, then hit **Add.** This will fill in one area of the Template.
+You'll need to Authorize the account. Now, choose the **Sites,** then the **Tables**, select the **Search Type**, then hit **Add.** This will fill in one area of the Template.
 
 Now, set up the report the way you like it. Then, hit **Share**, and make sure the report is set to **Public:**
 
@@ -90,10 +90,12 @@ Now you can set up your Google Search Console app:
 ![](https://support.optisigns.com/hc/article_attachments/48656942276115)
 
 - **Name -** The name of your Google Search Console asset. This is for organizational purposes within OptiSigns only and will not display on your screens.
-- **Embed Code-** The Embed Code you retrieved a moment ago should be pasted into this field.
+- **Embed Code -** The Embed Code you retrieved a moment ago should be pasted into this field.
 - **Update Interval -** How often OptiSigns will ping your Embed URL to update the data displayed on it. This is measured in seconds.
 
-> **NOTE**The Preview at this stage may display oddly. This is ok. We recommend pushing your Google Search Console app to a real screen for proper testing. Afterward, we can come back to this and alter the Width and Height elements if they need adjusting.
+> **NOTE**
+>
+> The Preview at this stage may display oddly. This is ok. We recommend pushing your Google Search Console app to a real screen for proper testing. Afterward, we can come back to this and alter the Width and Height elements if they need adjusting.
 
 Now, hit **Save**. You'll have created a Google Search Console app.
 
@@ -117,7 +119,9 @@ Then, select your created Google Search Console Asset:
 
 Now hit **Save**. Your Google Search Console asset will now display on screen.
 
-> **NOTE**You may need to alter the Width and Height on the Embed Code to get it to display exactly the way you want it. Be sure to push it to the intended screen first to test it - the Preview sometimes looks odd.
+> **NOTE**
+>
+> You may need to alter the Width and Height on the Embed Code to get it to display exactly the way you want it. Be sure to push it to the intended screen first to test it - the Preview sometimes looks odd.
 
 You can also deploy it as part of a split screen, allowing you to show other assets at the same time. See how in our [Split Screen app article.](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) It can also be displayed in a Playlist or Schedule.
 

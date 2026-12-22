@@ -15,7 +15,7 @@ OptiSigns devices are designed for easy, fast deployment. To support it, OptiSig
    ![The Screens page header with the Order Devices button highlighted](https://support.optisigns.com/hc/article_attachments/54796963539219)
 3. Select **how many devices** you'd like to order, then select **Next**.
    ![Device price and quantity stepper with the Next: Pre-configure button highlighted](https://support.optisigns.com/hc/article_attachments/54796963540243)
-4. You can **nameyourDevice** (which will have a label on the device), configure it with **Wi-Fi**, and adjust the **timezone**. Click **Next**.
+4. You can **name your Device** (which will have a label on the device), configure it with **Wi-Fi**, and adjust the **time zone**. Click **Next**.
    ![Pre-configure your devices with device name, time zone and Wi-Fi columns](https://support.optisigns.com/hc/article_attachments/54796947289747)
 5. Lastly, fill out and review your **payment** and **shipping** information to finish the order. If you have a promo code, that can be input here, as well.
    ![Order Summary at checkout with the promo code field highlighted](https://support.optisigns.com/hc/article_attachments/54796963543443)

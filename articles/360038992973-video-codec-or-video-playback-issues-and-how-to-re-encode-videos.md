@@ -34,6 +34,7 @@ In the OptiSigns portal, edit the screen and open the **Advanced** section. Unde
 ![Edit Screen Advanced section with the Video Player list open, showing Default, HTML5 Video Player and MPV Player](https://support.optisigns.com/hc/article_attachments/57195667168531)
 
 > **NOTE**
+>
 > **Video Player** appears only for screens running the OptiSigns Linux player, and only on plans that include advanced device management.
 
 ### Android Devices

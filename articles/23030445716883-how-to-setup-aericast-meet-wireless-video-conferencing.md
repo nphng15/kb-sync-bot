@@ -37,7 +37,7 @@ First, you will need to have your [screens set up and paired](https://www.optisi
 
 Then log on to our portal: <http://app.optisigns.com/>
 
-Go to **Files/Assets →Apps** and search for the **"AeriCast Wireless Presentation"** app.
+Go to **Files/Assets → Apps** and search for the **"AeriCast Wireless Presentation"** app.
 
 ![Files/Assets with the Apps button marked and the Add App dialog showing the AeriCast tile](https://support.optisigns.com/hc/article_attachments/55329561301139)
 
@@ -71,7 +71,6 @@ After saving, you can **Preview** the wall. It may take several seconds for the 
 ### 2. Assign it to your screen
 
 You can assign the AeriCast Wireless Presentation app directly to a screen by going to the **Screens** tab and selecting the screens you want to put it on.
-
 ![Screens page with Edit marked and the Edit Screen dialog holding an AeriCast asset](https://support.optisigns.com/hc/article_attachments/55329570011155)Alternatively, you can put the AeriCast Wireless Presentation asset in the **bottom strip of a Split Screen**:
 
 ![Split Screen editor: the bottom strip zone set to Type Asset with an AeriCast asset as Content](https://support.optisigns.com/hc/article_attachments/55329570011539)

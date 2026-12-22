@@ -3,7 +3,6 @@
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported
 
 OptiSigns supports a wide range of files for playback. Follow **[this guide](https://support.optisigns.com/hc/en-us/articles/360016247974)** if you need to know how to upload files. All supported files are:
-
 **All common images files:**
 
 - JPG
@@ -15,7 +14,9 @@ OptiSigns supports a wide range of files for playback. Follow **[this guide](htt
 
 - MP4
 
-> **NOTE**We recommend our users convert video files to MP4 before uploading.
+> **NOTE**
+>
+> We recommend our users convert video files to MP4 before uploading.
 
 **Video Codec:**
 

@@ -150,7 +150,7 @@ Back in OptiSigns, **reopen the app config** (or re-select the connection) so th
 
 ### Grant the Service Principal Access to the Data (Unity Catalog)
 
-**Only needed if you published with*Individual data permission***. With *Share data permission*, queries run on the publisher's credentials and you can skip this step.
+**Only needed if you published with** ***Individual data permission***. With *Share data permission*, queries run on the publisher's credentials and you can skip this step.
 
 > **NOTE**
 >

@@ -88,7 +88,9 @@ Once these values are filled in, hit **Add**. We are now ready to create a Table
 
 Now that we’ve got the Tableau integration set up, it’s time to create a Tableau asset. This asset determines how your report will show up on your screens.
 
-> **NOTE**See [**Note 2**](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Note2) if your workbook contains Broad Views.
+> **NOTE**
+>
+> See [**Note 2**](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Note2) if your workbook contains Broad Views.
 
 First, find the report you’d like to display. Hit **Share:**
 
@@ -115,7 +117,9 @@ Clicking the app will open this window:
 - **Update Interval -** Denotes how often the app will sync, measured in seconds.
 - **Authenticate with Connected App Integration -** Tick this box if you want to use Private reports. Since we set this up in [Steps 1](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Step1) and [2](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Step2), we recommend ticking this box. If you skipped those steps and only want to use Public reports, no need to check the box.
 
-> **NOTE**Tableau Cloud only allows 600 Update Interval requests per user/hour. See [**Note 3**](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Note3) for more information and solutions on how to handle this.
+> **NOTE**
+>
+> Tableau Cloud only allows 600 Update Interval requests per user/hour. See [**Note 3**](https://support.optisigns.com/hc/en-us/articles/39250660729747-How-to-Use-the-Tableau-App#Note3) for more information and solutions on how to handle this.
 
 Now it's time to authenticate your Shared Report URL with an appropriate Connected App Integration you set up earlier:
 
@@ -167,9 +171,9 @@ We have several recommendations on how to handle this with multiple devices:
 
 #### Note 4:
 
-In addition, Tableau has a [**Data Freshness Policy**](https://help.tableau.com/current/online/en-us/data_freshness_policy.htm)which limits the number of refreshes of a workbook using a live connection. This is a setting within Tableau that controls your refresh rate.
+In addition, Tableau has a [**Data Freshness Policy**](https://help.tableau.com/current/online/en-us/data_freshness_policy.htm) which limits the number of refreshes of a workbook using a live connection. This is a setting within Tableau that controls your refresh rate.
 
-To change this, go to the workbook you want to edit. Hit the **Info button→ Edit Freshness Policy...** then click **Ensure data is fresh every:** and set it to your desired freshness.
+To change this, go to the workbook you want to edit. Hit the **Info button → Edit Freshness Policy...** then click **Ensure data is fresh every:** and set it to your desired freshness.
 
 ![](https://support.optisigns.com/hc/article_attachments/47980799604755)
 

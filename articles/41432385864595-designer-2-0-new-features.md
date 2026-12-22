@@ -151,7 +151,9 @@ To customize the image size in a Repeater to your preference:
 - Select the **repeater image**
 - Select **Settings**
 - Select **Scale**
-- Choose **Fit, Stretch, or Zoom![Designer screenshot featuring a picture and arrows showing how to resize image](https://support.optisigns.com/hc/article_attachments/41432385847571)**
+- Choose **Fit, Stretch, or Zoom**
+
+**![Designer screenshot featuring a picture and arrows showing how to resize image](https://support.optisigns.com/hc/article_attachments/41432385847571)**
 
 ### Background Remover
 

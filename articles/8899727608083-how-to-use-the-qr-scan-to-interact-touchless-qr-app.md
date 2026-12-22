@@ -24,7 +24,9 @@ Now, let's get started in setting your's up!
 
 Go to our portal: <http://app.optisigns.com/>
 
-Then, go to **Engage → Explore More![](https://support.optisigns.com/hc/article_attachments/31431354872595)**
+Then, go to **Engage → Explore More**
+
+**![](https://support.optisigns.com/hc/article_attachments/31431354872595)**
 
 Next, click **QR Scan-to-Interact → Build**
 
@@ -74,7 +76,7 @@ Now, navigate to the **Engage** tab and find your **QR Scan-to-Interact** asset:
 
 It will appear on your design, where it can be dragged, resized, and placed anywhere you like.
 
-### firefox_Roe3CPM3YA.png
+![firefox_Roe3CPM3YA.png](https://support.optisigns.com/hc/article_attachments/32635409642899)
 
 Once you've placed it where you like, rename the asset and hit **Save**. Once the asset is saved, the **Push to Screens** option will become available:
 

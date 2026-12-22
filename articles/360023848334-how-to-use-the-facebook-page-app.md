@@ -49,7 +49,9 @@ After that, you can enter information for your wall.
 - **Name**: Name of your Facebook Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - **Page**: Page you want to use (if you have more than 1).
 
-  > **IMPORTANT**A Facebook asset can only access a single page, and this can only be changed during the creation of the asset. In order to change this, you will need to delete this asset and create a new one.
+  > **IMPORTANT**
+  >
+  > A Facebook asset can only access a single page, and this can only be changed during the creation of the asset. In order to change this, you will need to delete this asset and create a new one.
   >
   > If you wish to display multiple Facebook pages, you will need to create individual assets for each one, then use them in a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists).
 - **Display Mode**: Choose how you want your Facebook page to display. There are numerous options here - play around with them, and they should automatically populate the Preview area on the right. Choose the one which suits you best!

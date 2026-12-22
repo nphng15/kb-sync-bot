@@ -93,7 +93,7 @@ Set up a [Virtual Screen app](https://support.optisigns.com/hc/en-us/articles/36
 
 > **IMPORTANT**
 >
-> The Virtual Screen app requires a [**Pro Plus plan or above**](https://www.optisigns.com/pricing)and is limited to one per account.
+> The Virtual Screen app requires a [**Pro Plus plan or above**](https://www.optisigns.com/pricing) and is limited to one per account.
 
 To get started, click **Files/Assets** within the OptiSigns app and navigate to **Apps**.
 

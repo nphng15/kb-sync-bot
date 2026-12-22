@@ -20,7 +20,9 @@ There are two different methods to adding Google Sheets to your DataSources:
 - Once your Google Sheets is imported into a table in our portal, click **Save**
 - **Name** your DataSource something easily recognizable
 - Select your Synchronization and Update Interval
-- Click **DoneMethod 2: Through Account Settings**
+- Click **Done**
+
+**Method 2: Through Account Settings**
 
 - In our portal, select your account name, then **More**, then **DataSources**
 - Select **Google Sheets**from the list of options
@@ -41,7 +43,9 @@ There are two different methods to adding Google Sheets to your DataSources:
   - *This is better for more consistent update intervals, but could cause performance issues.*
 - **Periodic background sync:** This option periodically syncs data to your server in the background at regular intervals, reducing the need for direct queries to the device.
 
-> **IMPORTANT**OptiSync does not support special characters (i.e. anything outside the scope of an English-language keyboard). This will cause the system data to read as blank, and it will not show.
+> **IMPORTANT**
+>
+> OptiSync does not support special characters (i.e. anything outside the scope of an English-language keyboard). This will cause the system data to read as blank, and it will not show.
 
 **Update Interval**
 

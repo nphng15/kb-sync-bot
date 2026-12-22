@@ -73,7 +73,9 @@ The remaining options live in two collapsible sections, **Clock Settings** and *
 
 ![Theme Settings with Text Color and Background Color highlighted](https://support.optisigns.com/hc/article_attachments/54685881353619)
 
-> **NOTE**Using Modern Digital, there are 6 Color Presets: Neon Cyberpunk, Minimalist Zen, Retro Digital, Elegant Classic, Gaming RGB, and Nature Organic.  The Background colors of these Presets cannot have their gradients changed. Modern Digital also has its own **Font Family**, **Font Size**, and **Text Animation** options.
+> **NOTE**
+>
+> Using Modern Digital, there are 6 Color Presets: Neon Cyberpunk, Minimalist Zen, Retro Digital, Elegant Classic, Gaming RGB, and Nature Organic.  The Background colors of these Presets cannot have their gradients changed. Modern Digital also has its own **Font Family**, **Font Size**, and **Text Animation** options.
 
 #### Analog Clocks
 

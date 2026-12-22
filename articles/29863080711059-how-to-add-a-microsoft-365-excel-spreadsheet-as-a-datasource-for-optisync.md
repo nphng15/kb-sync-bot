@@ -10,7 +10,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/29863080711059-How-
 
 There are two different methods to adding Excel Spreadsheet to your DataSources:
 
-> **IMPORTANT NOTE**OptiSync does not currently (as of 1/15/2025) support Excel's date formatting. In order for dates to properly display, they will need to be redone in TEXT format, or use a formula (like =TEXT(A1, "mm/dd/yy")) to convert them.
+> **IMPORTANT NOTE**
+>
+> OptiSync does not currently (as of 1/15/2025) support Excel's date formatting. In order for dates to properly display, they will need to be redone in TEXT format, or use a formula (like =TEXT(A1, "mm/dd/yy")) to convert them.
 
 #### Method 1: Through Designer
 
@@ -24,7 +26,9 @@ There are two different methods to adding Excel Spreadsheet to your DataSources:
 - Double check your table, select **Update**
 - **Name** your DataSource something easily recognizable
 - Select your Synchronization and Update Interval
-- Click **DoneMethod 2: Through Account Settings**
+- Click **Done**
+
+**Method 2: Through Account Settings**
 
 - In our portal, select your account name, then **More**, then **DataSources**
 - Click **Microsoft 365 Excel**

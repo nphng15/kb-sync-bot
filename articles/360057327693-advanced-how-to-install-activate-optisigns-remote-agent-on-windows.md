@@ -13,7 +13,9 @@ Before we start, please make sure you have the following:
 - You have the authorization, privilege to install apps and background services on your Windows device
 - Windows version 7 or later.
 
-> **NOTE**The Remote Control feature is only available to subscribers with a **Pro Plusplan or above.**
+> **NOTE**
+>
+> The Remote Control feature is only available to subscribers with a **Pro Plus plan or above.**
 
 ## How to Install & Activate OptiSigns Remote Agent on Windows
 
@@ -25,7 +27,7 @@ Run it, and follow the steps to install.
 
 Once installation is finished, go to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/)
 
-Click **Edit Screen →Advanced → More** to expand device management options.
+Click **Edit Screen → Advanced → More** to expand device management options.
 Then click **Activate.**
 
 ![](https://support.optisigns.com/hc/article_attachments/19187687767443)

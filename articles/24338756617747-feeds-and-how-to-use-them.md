@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/24338756617747-Feed
 
 ## Want to bring your screens to life with curated content across a variety of topics? Let's get to know OptiSigns Feeds!
 
-> Use CaseIn a bustling warehouse, digital screens featuring prebuilt videos around OSHA standards become the backbone of safety training. These videos regularly play, reinforcing critical safety protocols, best practices, and hazard awareness among employees. As workers navigate the busy environment, these engaging and informative videos serve as constant reminders, fostering a culture of safety and significantly reducing the risk of accidents.
+> Use Case
+>
+> In a bustling warehouse, digital screens featuring prebuilt videos around OSHA standards become the backbone of safety training. These videos regularly play, reinforcing critical safety protocols, best practices, and hazard awareness among employees. As workers navigate the busy environment, these engaging and informative videos serve as constant reminders, fostering a culture of safety and significantly reducing the risk of accidents.
 
 ## What are OptiSigns Feeds?
 
@@ -57,7 +59,9 @@ Finally, push your Feeds to your screen! If you need help learning how to do thi
 
 Each feed has a recommended duration. This way it helps keep the screen fresh, not repetitive content.
 
-> For example:The Warehouse - Slip, Trip, & Fall Prevention feed totals about 7 minutes across 13 items, and its recommended duration is 30s. In a playlist, the feed plays for 30s and then hands off to the next item. The next time the playlist loops back, the feed resumes where it left off and continues through its remaining content, until it reaches the end — then it starts over.
+> For example:
+>
+> The Warehouse - Slip, Trip, & Fall Prevention feed totals about 7 minutes across 13 items, and its recommended duration is 30s. In a playlist, the feed plays for 30s and then hands off to the next item. The next time the playlist loops back, the feed resumes where it left off and continues through its remaining content, until it reaches the end — then it starts over.
 
 ## That's it!
 

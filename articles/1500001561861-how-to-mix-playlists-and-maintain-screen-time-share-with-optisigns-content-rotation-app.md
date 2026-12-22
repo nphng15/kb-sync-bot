@@ -58,7 +58,9 @@ You have added a Content Rotation app.
 
 You can assign the newly created Content Rotation asset to your screen by going to Screens, click Edit screens and assign the asset to screens that you want.
 
-**If you really curious about how the system mix the playlist, you can check out these cases:Case 1**- Enforce each item duration limit = checked + Repeat (This is the default case)
+**If you really curious about how the system mix the playlist, you can check out these cases:**
+
+**Case 1**- Enforce each item duration limit = checked + Repeat (This is the default case)
 Playlist A -> 5 items: Rotate A: 1 item - 20s
 A1: 10s
 A2: 20s

@@ -2,7 +2,9 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/22474034993043-Advanced-Playlist-Item-Playback-Control-Campaign-Management
 
-> **NOTE**This feature is available to **Pro Plus**subscribers or higher.
+> **NOTE**
+>
+> This feature is available to **Pro Plus**subscribers or higher.
 
 OptiSigns includes playlist settings for you to control playlist item playback. This allows you granular control, and lets you control the item playback in a specific way.
 
@@ -31,7 +33,9 @@ Once the Sub-playlist control is enabled, there are 2 settings available for you
 
 ![](https://support.optisigns.com/hc/article_attachments/22476049744019)
 
-> **NOTE**Enabling "Sync Play" on your Master Playlist will ignore Sub-playlist control.
+> **NOTE**
+>
+> Enabling "Sync Play" on your Master Playlist will ignore Sub-playlist control.
 
 #### 2) How to use resume on the next play
 

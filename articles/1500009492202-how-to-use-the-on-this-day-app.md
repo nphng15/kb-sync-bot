@@ -18,7 +18,6 @@ Go to **Files/Assets**, then click **Apps:**
 
 ![Files/Assets page with the Apps button highlighted in the left sidebar](https://support.optisigns.com/hc/article_attachments/55412627782035)
 Click **On This Day**:
-
 ![Add App dialog searched for On This Day, with the On This Day tile highlighted](https://support.optisigns.com/hc/article_attachments/55412673071379)
 
 Enter the app information:

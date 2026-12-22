@@ -24,7 +24,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/42526907045651-Phot
 
 Using Designer, you can use a wide array of stock Photos, GIFs from GIPHY, and customizable QR codes to make your designs more dynamic.
 
-For more general information on the Designer app, see our [**Getting Started in Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer)guide.
+For more general information on the Designer app, see our [**Getting Started in Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer) guide.
 
 These options can be accessed from the Designer Side Menu:
 
@@ -44,7 +44,9 @@ To edit the photo, select it. The Top Menu options will change:
 
 We’ll go over each of these options in turn.
 
-> **NOTE**The following information also applies to images added via the **Image** option, uploaded from your device or as an asset.
+> **NOTE**
+>
+> The following information also applies to images added via the **Image** option, uploaded from your device or as an asset.
 
 ### Background
 
@@ -138,14 +140,16 @@ Here, choose how the image will be scaled. There are three options:
 - **Stretch** - Stretches the image to fill the entire screen.
 - **Zoom** - Zooms in on the image to fill up the entire screen. Not recommended for small images on large displays, as this will create blurriness.
 
-> **NOTE**If a URL is provided, the **Scale** option will not appear.
+> **NOTE**
+>
+> If a URL is provided, the **Scale** option will not appear.
 
 Expanding the **Settings** section will provide these options for your link:
 
 ![settings options](https://support.optisigns.com/hc/article_attachments/42526890586131)
 
 - **Duration (seconds) -** When the link is clicked or tapped, how long the link or asset will display before returning to the main design. This starts from the last touch on the screen or time the link was clicked.
-- **Preload-** When checked, the website will load when the design does. This reduces the amount of time it takes for the website to pop up when the link is clicked. However, having numerous links needing to load may cause lag.
+- **Preload -** When checked, the website will load when the design does. This reduces the amount of time it takes for the website to pop up when the link is clicked. However, having numerous links needing to load may cause lag.
 
 Expanding the **Close & Nav Bar Styler** section will provide these options for your link:
 
@@ -155,7 +159,7 @@ This section refers to the button that will appear on your screens when it is pu
 
 ![icon](https://support.optisigns.com/hc/article_attachments/42526906967699)
 
-- **Icon Position -** Shows where this icon will appear. Defaults toBottom Center, but can be placed anywhere along the top or bottom, or turned off entirely.
+- **Icon Position -** Shows where this icon will appear. Defaults to Bottom Center, but can be placed anywhere along the top or bottom, or turned off entirely.
 - **Icon Style -** Allows you to set the styling of the icon. Choose from Label, Solid, Round, or Default (see above)
 - **Icon Size -** Allows you to change the icon’s size. Choose from Small, Medium, Large, or Default (see above)
 - **Icon Color** - Change the hexadecimal HTML color of the icon to better fit your design.
@@ -173,7 +177,7 @@ Selecting the **Settings** button will open the **Data Mapping** section on the 
 
 ![settings option data mapping side menu](https://support.optisigns.com/hc/article_attachments/42526890589075)
 
-Clicking **Make Data Mapping** allows you to make the selected text dynamic, mapped to one of your existing DataSources. See our article on [**Dynamic DataSources with OptiSync**](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync)for more information.
+Clicking **Make Data Mapping** allows you to make the selected text dynamic, mapped to one of your existing DataSources. See our article on [**Dynamic DataSources with OptiSync**](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync) for more information.
 
 ### Effects
 
@@ -185,7 +189,9 @@ Selecting the **Effects** option allows you to change a number of different aspe
 
 Here, you have numerous options. We’ll go over each of them in turn.
 
-> **NOTE**Many of these options are best used with a **transparent background**, else you will not see much difference.
+> **NOTE**
+>
+> Many of these options are best used with a **transparent background**, else you will not see much difference.
 
 Expanding the **Color** section allows you to add color to the photo or image.
 
@@ -235,7 +241,7 @@ Selecting the **Animate** button will allow you to add animations to your photos
 
 ![animate side menu](https://support.optisigns.com/hc/article_attachments/42526890619923)
 
-There are numerous options for adding Animations to your design. For more information on this, see our [**Animations**](https://support.optisigns.com/hc/en-us/articles/42305104960147-Animation)article.
+There are numerous options for adding Animations to your design. For more information on this, see our [**Animations**](https://support.optisigns.com/hc/en-us/articles/42305104960147-Animation) article.
 
 ### Position
 
@@ -270,7 +276,9 @@ Selecting the **Position** option will open the Position section of the Side Men
 
 ![lock and copy style button graphic](https://support.optisigns.com/hc/article_attachments/42526907016595)
 
-> **NOTE**The "Lock" feature is only available for [**Pro Plus plan users and above**](https://www.optisigns.com/pricing).
+> **NOTE**
+>
+> The "Lock" feature is only available for [**Pro Plus plan users and above**](https://www.optisigns.com/pricing).
 
 Clicking the **Lock** button will lock the selected photo or image in place, preventing any changes from being made to it.
 
@@ -359,7 +367,7 @@ Here we'll solve some common issues our users may run into when using Photos, GI
 
 When a GIF is added to a [Split Screen app](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App), the resolution will not carry over, and the GIF will appear cut off.
 
-To fix this issue, follow the instructions in our [**How to Fix the Scaling Issue on OptiSticks**](https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device-Gen-3)article. When you reach the **Display Size** menu, change the display size to **Smallest:**
+To fix this issue, follow the instructions in our [**How to Fix the Scaling Issue on OptiSticks**](https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device-Gen-3) article. When you reach the **Display Size** menu, change the display size to **Smallest:**
 
 ![](https://support.optisigns.com/hc/article_attachments/45089067779219)
 

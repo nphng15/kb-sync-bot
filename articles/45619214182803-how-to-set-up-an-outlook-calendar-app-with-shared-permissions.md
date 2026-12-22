@@ -20,7 +20,7 @@ To set up Resource permissions and display them on OptiSigns, you'll need:
 
 - Administrator Access to a Microsoft Business Account
 - A Room or Equipment Resource to display
-- An OptiSigns[**Standard Plan or higher**](https://www.optisigns.com/pricing)
+- An OptiSigns [**Standard Plan or higher**](https://www.optisigns.com/pricing)
 
 ## Step 1: Granting the Proper Resource Permissions to a User Account
 

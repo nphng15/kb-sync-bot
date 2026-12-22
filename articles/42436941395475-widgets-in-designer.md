@@ -20,7 +20,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/42436941395475-Widg
 
 Using Designer, you can add Widgets to make your designs more dynamic. Widgets display complex content from various sources, including other apps, allowing unparalleled customization for your designs.
 
-For more general information on the Designer app, see our [**Getting Started in Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer)guide.
+For more general information on the Designer app, see our [**Getting Started in Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer) guide.
 
 The **Widgets** tab can be accessed from the Designer Side Menu:
 
@@ -92,7 +92,9 @@ Clicking the **Position** option allows you to change the image layering and set
 
 ![video widget format options](https://support.optisigns.com/hc/article_attachments/42459962073747)
 
-> **NOTE**The Format Options menu may be slightly different depending on the asset - for instance, Canva has a slightly different format.
+> **NOTE**
+>
+> The Format Options menu may be slightly different depending on the asset - for instance, Canva has a slightly different format.
 
 Clicking the **Position** option allows you to change the video layering and set it as a background.
 
@@ -295,7 +297,7 @@ Clicking the **Settings** button with it selected brings up these options:
 
 - **Opacity** - Change the opacity of the background color.
 
-**Data Mapping** - Allows mapping of dynamic data sources to your scrolling text element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync)article.
+**Data Mapping** - Allows mapping of dynamic data sources to your scrolling text element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync) article.
 
 ## Calendar
 
@@ -335,7 +337,7 @@ Setting up the Meeting Room widget involves several steps:
 1. Set up Room Mailboxes in your Microsoft 365 account. You can find out
    how
    to do that
-   [**here**](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/room-and-equipment-mailboxes?view=o365-worldwide)**.*Ensure the auto accept Meeting Request option is turned on**.*
+   [**here**](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/room-and-equipment-mailboxes?view=o365-worldwide)**.** ***Ensure the auto accept Meeting Request option is turned on**.*
 2. Have your Global Administrator delegate or set up access for the room's
    resource
    calendar for your account by:
@@ -362,7 +364,9 @@ Selecting the Meeting Room widget and clicking **Settings** will let you format 
 
 **Source -** Shows the source of the Meeting Room app. The Room can be manually refreshed here, and the Source itself can be Replaced if needed.
 
-> **NOTE**The Room can only be selected during the creation of the widget. To change this later, you will have to delete the widget and create a new one.
+> **NOTE**
+>
+> The Room can only be selected during the creation of the widget. To change this later, you will have to delete the widget and create a new one.
 
 **Formats**
 
@@ -397,7 +401,7 @@ To customize a Scrolling Vertical widget, select it, then click **Settings**.
 - **Background Color** - Choose the color of the background. Choose between preset colors, colors already used in this design, or through the color picker.
 - **Opacity** - Change the opacity of the background color.
 
-**Data Mapping** - Allows mapping of dynamic data sources to your scrolling vertical element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync)article.
+**Data Mapping** - Allows mapping of dynamic data sources to your scrolling vertical element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync) article.
 
 ## AeriCast
 
@@ -405,7 +409,9 @@ To customize a Scrolling Vertical widget, select it, then click **Settings**.
 
 **AeriCast** allows you to insert an AeriCast app into your design for easy video conferencing.
 
-> **NOTE**To use AeriCast, you'll need an [**AeriCast Add-On**](https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing) for the screen you'll be using it on.
+> **NOTE**
+>
+> To use AeriCast, you'll need an [**AeriCast Add-On**](https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing) for the screen you'll be using it on.
 
 Simply select an existing AeriCast add-on app to place it in the design.
 

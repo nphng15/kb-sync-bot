@@ -35,7 +35,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/30310366838803-Enab
 
 ![mceclip0 (1).png](https://support.optisigns.com/hc/article_attachments/32404360390803)
 
-1. Open the OptiSigns portal and go to the [**Screens**](https://app.optisigns.com/app/screenManagement)page
+1. Open the OptiSigns portal and go to the [**Screens**](https://app.optisigns.com/app/screenManagement) page
 2. Click **Edit Screen**on the preferred screen.
 3. Open the **Advanced** section, expand the **More** settings**.**
 4. Next to **Lock Down**, click the **Activate** button.
@@ -53,9 +53,9 @@ The device is now in lock down mode.
 
 ### In the OptiSigns Portal
 
-### mceclip1 (1) (3).png
+![mceclip1 (1) (3).png](https://support.optisigns.com/hc/article_attachments/32404655924755)
 
-1. Open the OptiSigns portal and go to the [**Screens**](https://app.optisigns.com/app/screenManagement)page
+1. Open the OptiSigns portal and go to the [**Screens**](https://app.optisigns.com/app/screenManagement) page
 2. Click **Edit Screen**on the preferred screen.
 3. Open the **Advanced** section, expand the **More** settings**.**
 4. Click "**Deactivate**" on the right side of the Edit Screen pop-up.
@@ -63,7 +63,7 @@ The device is now in lock down mode.
 ### On the Device Level
 
 1. Tap on your screen **6 times**, and a pop-up window will appear.
-2. Enter the **unlockpassword**.
+2. Enter the **unlock password**.
 3. The device is now unlocked.
 
 *Based on your device, the location you must tap may be in a specific area.*

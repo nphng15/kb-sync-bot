@@ -31,7 +31,7 @@ Legacy DataSources are particularly useful for pairing with our [**Scrolling Tex
 
 To get started, you’ll need to create a design. To do this, go to **Files/Assets → Apps → Designer**.
 
-For this example, we’ve used one of our [pre-built Templates](https://canvas.optisigns.com/) as the design. For yours, you can explore our 5000+ template library, or create a design from scratch. See our article on [**Getting Started with Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer)if you need help.
+For this example, we’ve used one of our [pre-built Templates](https://canvas.optisigns.com/) as the design. For yours, you can explore our 5000+ template library, or create a design from scratch. See our article on [**Getting Started with Designer**](https://support.optisigns.com/hc/en-us/articles/42087942047379-Getting-Started-with-Designer) if you need help.
 
 Now, we’ll need to add a Data Mapping to an element. Click the Element you want to map to your DataSource, then hit the **Settings** button. Then, click **Make Data Mapping**.
 

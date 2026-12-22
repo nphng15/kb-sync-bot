@@ -47,7 +47,7 @@ If you don't have an account already, create one, or you can also log in with Go
 
 ![mceclip2.png](https://support.optisigns.com/hc/article_attachments/26398783272595)
 
-Once you logged in Click "**Addscreen**" button
+Once you logged in Click "**Add screen**" button
 
 ![mceclip3.png](https://support.optisigns.com/hc/article_attachments/26398783275923)
 

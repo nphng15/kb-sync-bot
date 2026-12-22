@@ -224,7 +224,7 @@ Finally, go to the **Users and groups** section within Azure and assign your gro
 
 It’s often convenient to have the OptiSigns app appear as a clickable option on your company’s Office.com portal.
 
-To set this up, you'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit→Advanced→More**.
+To set this up, you'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit → Advanced → More**.
 
 ![edit screen advanced more](https://support.optisigns.com/hc/article_attachments/38825933298579)
 

@@ -64,7 +64,6 @@ You can add your data source through **Account Settings** or through **Designer 
 [Video: Video](https://www.canva.com/design/DAGGKyoz5wE/tatblaOkBVslsuHbrJ79eA/view?embed)
 
 You can add any data source, such as an Excel sheet, Google Sheet, POS system, inventory management system, HRIS, or other systems. You can also create a table directly in OptiSigns.
-
 ![](https://support.optisigns.com/hc/article_attachments/29687726573203)
 
 **Please follow these guides to upload different kinds of DataSources:**
@@ -110,7 +109,9 @@ A pop-up message will appear, asking "**Would you like to use this data in a Rep
 - **Use in a Repeater:** This will include the data source element in a Repeater component.
   - **Repeater** is a tool that can be used on the Designer application to display and repeat a list of items dynamically.
 
-> **IMPORTANT**OptiSync does not support special characters (i.e. anything outside the scope of an English-language keyboard). This will cause the system data to read as blank, and it will not show.
+> **IMPORTANT**
+>
+> OptiSync does not support special characters (i.e. anything outside the scope of an English-language keyboard). This will cause the system data to read as blank, and it will not show.
 
 When you choose to use the data as a Repeater, you're presented with additional options:
 
@@ -133,7 +134,9 @@ You can edit both the template and the Repeater in Designer!
 Within the Repeaters section, it will contain several ready to use "**Repeater components**" and "**Repeater Templates.**"
 
 > What is the Difference Between the two?
+>
 > **Repeater Component:** designed to manage and display repeating elements along with some design elements. You can incorporate this Repeater component into any template design of your choice—it doesn't need to be a Repeater template. Once added, you simply connect it to your data source. Think of it as a widget that can be easily implemented and customized across different designs to dynamically display data.
+>
 > **Repeater Template:** specifically designed to display repeating elements within a predefined template or design layout. Like other templates, it will replace any existed design when applied. You can still make edits and changes as desired. Again, users will only need to download it and connect to your desired data source.
 
 Any of these elements can have a DataSource mapped to them, then be edited in the same manner as any other Designer component.
@@ -195,7 +198,7 @@ This advanced feature allows you to change the appearance of specific data in yo
 
 1. In Designer, double click on the Repeater that you'd like to change. (This will open the Repeater Editor.)
 2. Select the element in the Repeater you want to edit, then click **Settings** at the top
-3. Click **AdvancedOptions** in the Side Menu
+3. Click **Advanced Options** in the Side Menu
 4. Click **+ Property Mapping** (You'll press this for every new instance of mapping you'd like)
 5. Clicking on the Property menu, select one of the options from the drop down shown above from the drop down menu or manually type in one of the available options listed below.
 6. Clicking on the Value menu, selecting the correlating column name (This information is pulled from your DataSource).
@@ -206,10 +209,10 @@ This advanced feature allows you to change the appearance of specific data in yo
 
 | Property | What it does | Value |
 | --- | --- | --- |
-| Fill Color | Change the color of a selected shape or text in your Repeater | Accepts a valid **Hexcolorvalue** or **color** name (e.g., #CE657E or Red) |
+| Fill Color | Change the color of a selected shape or text in your Repeater | Accepts a valid **Hex color value** or **color** name (e.g., #CE657E or Red) |
 | Font Size | Change the size of a text font and how it appears on screens | Accepts numerical value (e.g., 20) |
 | Font Family | Change the font of a selected text, such as Arial, Times New Roman, or custom fonts. | Accepts a string values representing the font family. (e.g., Times New Roman) |
-| Background Color | Change the background color of a selected shape or text in your Repeater. | Accepts a valid **Hexcolorvalue** or **color** name (e.g., #CE657E or Red) |
+| Background Color | Change the background color of a selected shape or text in your Repeater. | Accepts a valid **Hex color value** or **color** name (e.g., #CE657E or Red) |
 | Font Weight | Change the weight or thickness of the text font, making it appear lighter or bolder. | Accepts specific values: normal, bold, lighter, bolder, unset, or 100, 200, 300, 400, 500, 600, 700, 800, 900 |
 | Underline | Specify whether you want the text underlined for emphasis. | Boolean value; accepts true/false or 0/1 |
 | Linethrough | Specify whether you want a line striking through the text. | Boolean value; accepts true/false or 0/1 |
@@ -243,7 +246,7 @@ If you'd like to change how the formatting of certain data from your DataSource 
 
 Once your design is completed, it is ready to push to screen.
 
-*(Here's* [***a guide***](https://support.optisigns.com/hc/en-us/articles/18988049363859)*if you need further assistance with this.)*
+*(Here's* [***a guide***](https://support.optisigns.com/hc/en-us/articles/18988049363859) *if you need further assistance with this.)*
 
 ![](https://support.optisigns.com/hc/article_attachments/42702980943507)
 

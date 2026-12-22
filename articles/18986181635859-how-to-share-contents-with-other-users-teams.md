@@ -8,11 +8,13 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/18986181635859-How-
 
 **Use Case:** You want to share global or specific regional folders with users/teams. Set up the permission in the folder. A Shared Folder gives OptiSigns Account Admins/Owners the ability to share content with different users/teams. Shared Folder works on any feature in OptiSigns, including Screens, Files/Assets, Playlists, or Schedule Tabs.
 
-- [**Here**](https://support.optisigns.com/hc/en-us/articles/360044600474)are more details about the Folder Level Security feature.
+- [**Here**](https://support.optisigns.com/hc/en-us/articles/360044600474) are more details about the Folder Level Security feature.
 - [**Here**](https://support.optisigns.com/hc/en-us/articles/360034883113) are more details about the Teams feature.
 
 > Best Practices
+>
 > **Central Management:** Create screens in each team and share them back to the default team for centralized management.
+>
 > **Corporate-Wide Content:** Develop corporate-wide content in the default team and share it with other teams for broader distribution.
 
 ### Here's how it works in detail:

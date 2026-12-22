@@ -22,7 +22,7 @@ To set up a Japan Earthquake app, go to the **Files/Assets** tab, then click **A
 
 | **English / 英語** | **Japanese / 日本語** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/53095667603987) | ![](https://support.optisigns.com/hc/article_attachments/53095698122003) |
 
 Find and click on **地震情報 / Japan Earthquake**.
 
@@ -61,7 +61,7 @@ This brings us to the **Edit Screen** tab:
 
 | **English / 英語** | **Japanese / 日本語** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/53095698137363) | ![](https://support.optisigns.com/hc/article_attachments/53095698139283) |
 
 Here, select **Asset** under Content type. If you already have an Asset, Playlist, or Schedule selected, you can hit **Change**.
 

@@ -16,7 +16,7 @@ To get an Within OptiSigns, click the profile menu on the top right, go to **Mor
 
 Or, click this link: <https://app.optisigns.com/app/s/apikeys>
 
-### OptiSigns profile menu with More expanded, showing API Keys in the submenu
+![OptiSigns profile menu with More expanded, showing API Keys in the submenu](https://support.optisigns.com/hc/article_attachments/55264237024403)
 
 ### Create API Key
 

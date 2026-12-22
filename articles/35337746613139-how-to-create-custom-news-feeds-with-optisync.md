@@ -77,7 +77,7 @@ Setting up this API gateway will consist of two parts:
 
 The first step in this process is obtaining the SiteID value for your SharePoint site. This is necessary to obtain the proper URL to make the API request.
 
-To do this, download [**Postman**](https://www.postman.com/)or another API platform. Then, send a GET request to the following URL:
+To do this, download [**Postman**](https://www.postman.com/) or another API platform. Then, send a GET request to the following URL:
 
 ```
 https://graph.microsoft.com/v1.0/sites/[YOUR-SHAREPOINT-SITE-URL]
@@ -170,7 +170,9 @@ Your news stories will have similar data sets if you’re following this guide. 
 - “thumbnailWebURL”
   - Inputting this URL will display the banner image.
 
-> **NOTE**You will also want to make note of the “promotionKind” data value. These will be useful for applying filters later on. Other values can also be made use of with Filters, should you so desire.
+> **NOTE**
+>
+> You will also want to make note of the “promotionKind” data value. These will be useful for applying filters later on. Other values can also be made use of with Filters, should you so desire.
 
 ### Step 3: Creating a News Feed Using Designer in OptiSigns
 
@@ -252,7 +254,7 @@ Hopefully this is an effective demonstration of some of OptiSync’s abilities.
 
 ### Applying Filters to Customize Which News Stories to Display
 
-What news stories you wish to display may vary depending on a number of factors. In order to filter out undesired or redundant stories, you can make use of the OptiSigns **DataSourceFilter**.
+What news stories you wish to display may vary depending on a number of factors. In order to filter out undesired or redundant stories, you can make use of the OptiSigns **DataSource Filter**.
 
 To get started, highlight the data you want to filter, then hit **Settings.** Next, hit the **Filter** option under your DataSource.
 

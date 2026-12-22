@@ -97,7 +97,9 @@ Now you can see, the first 2 assets in the playlist are removed from the playlis
 
 ![OptiSigns playlist editor showing demo_playlist with one item left, Houston Weather at 10 sec.](https://support.optisigns.com/hc/article_attachments/55315410793875)
 
-**Previous Article - [Tutorial: Pair and Assign Content to Screen](https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen)Next Article - [Tutorial: Creating or Updating Website Assets Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL)**
+**Previous Article - [Tutorial: Pair and Assign Content to Screen](https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen)**
+
+**Next Article - [Tutorial: Creating or Updating Website Assets Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL)**
 
 ## Related Articles
 

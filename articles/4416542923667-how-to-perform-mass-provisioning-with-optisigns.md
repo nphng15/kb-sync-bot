@@ -16,9 +16,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/4416542923667-How-t
 > **NOTE:** Mass Provisioning is only available to **Enterprise** plan subscribers.
 
 Customers on the Enterprise Plan can now perform mass provisioning with OptiSigns. It is supported on OptiSigns Android Player, Android OS devices, Windows, Linux, Raspberry Pi, ChromeOS, or AppleTV.
-
 If running a large deployment of digital signs, mass provisioning will save a lot of time and effort.
-
 For example, when you use our RPI image or have MDM software to display the OptiSigns player on a device, the mass provisioning feature lets you set up the device and get it connected to your account without having to set up each device individually.
 
 ## How to Set Up Mass Provisioning in the OptiSigns Portal
@@ -70,7 +68,6 @@ Once the template is created, it will be available under the list of provisionin
 
 ![provisioning templates screen with arrow pointing at file name button](https://support.optisigns.com/hc/article_attachments/4416548298259)
 If you want to set up WiFi at the same time as provisioning, click the **Manage Stored WiFi** button.
-
 In the popup, click "Add New WiFi", then enter the WiFi SSID and password. The WiFi will be stored and available to use in the provisioning template.
 ![manage stored wifi screen with arrow pointing at add new wifi button](https://support.optisigns.com/hc/article_attachments/4416570772627)
 
@@ -79,7 +76,6 @@ In the popup, click "Add New WiFi", then enter the WiFi SSID and password. The W
 If you want the device name preassigned for each device, follow this step. Otherwise, proceed to the Deployment section below.
 To preassign the device name, choose **Preconfigure Devices** feature on the **Screens**tab to create a device list with a pairing code:
 ![screens tab with arrows showing how to get to preconfigure devices option](https://support.optisigns.com/hc/article_attachments/4416556453779)
-
 In the popup, specify how many screens you want to preconfigure.
 ![preconfigure devices options screen 1](https://support.optisigns.com/hc/article_attachments/4416556459923)
 Enter a prefix  to give to your device and assign some initial content to display onscreen. The device name will be generated based on the prefix with a sequence number added. This name can be changed later before deployment.

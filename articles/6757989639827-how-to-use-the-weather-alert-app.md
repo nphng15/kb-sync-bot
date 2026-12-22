@@ -18,7 +18,7 @@ First, you will need to have your screens set up and paired. For more informatio
 
 Then log on to our portal: <http://app.optisigns.com/>
 
-Go to **Files/Assets →App:**
+Go to **Files/Assets → App:**
 
 ![firefox_kPfbAwbaLY.jpg](https://support.optisigns.com/hc/article_attachments/39068976500115)
 

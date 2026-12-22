@@ -2,7 +2,9 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/4404151402899-How-to-Use-OptiSigns-Template-Designer-to-Make-Your-Digital-Signs-in-Minutes
 
-> **Important:** Designer 2.0 is currently the default option, but you can still go back to Designer 1.0 by clicking the "Use Designer 1.0" button in the top-right corner. ![](https://support.optisigns.com/hc/article_attachments/42099317838355)
+> **Important:** Designer 2.0 is currently the default option, but you can still go back to Designer 1.0 by clicking the "Use Designer 1.0" button in the top-right corner.
+>
+> ![](https://support.optisigns.com/hc/article_attachments/42099317838355)
 
 OptiSigns has an extensive library of thousands of templates, covering various industries, along with a user-friendly Designer tool that enables you to create captivating promotions, events, marketing content, and menus within minutes!
 
@@ -57,7 +59,7 @@ You can rename the design by clicking on the name on top bar:
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/41677809125779) | ![](https://support.optisigns.com/hc/article_attachments/41677774744851) |
 
 ## Assigning your design to your screen
 
@@ -76,9 +78,7 @@ Stock Photo is powered by **Unsplash** with 1.5M and growing number of photos.
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
-
-##
+| ![](https://support.optisigns.com/hc/article_attachments/41677809129491) | ![](https://support.optisigns.com/hc/article_attachments/41677809131155) |
 
 ## Adding an Uploaded Image File/Asset to your design
 
@@ -86,7 +86,7 @@ If you want to add a File or Asset you've already uploaded to OptiSigns to your 
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/41677774752019) | ![](https://support.optisigns.com/hc/article_attachments/41677809133971) |
 
 Then select your asset from the Files/Assets pop-up window:
 
@@ -105,14 +105,14 @@ There are 1000+ well designed icons and elements to browse, search and choose fr
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/41677809134739) | ![](https://support.optisigns.com/hc/article_attachments/41677774771859) |
 
 Click on any icon to add it into your design.
 You then can further edit its size, color, opacity, etc. by clicking on the icon once it's in your designs canvas.
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-| Customization options are available in the top context bar when double clicked | Customization options are available in the top context bar and selecting "**Effects**" will provide further options in the left sidemenu. |
+| Customization options are available in the top context bar when double clicked ![](https://support.optisigns.com/hc/article_attachments/41677774773011) | Customization options are available in the top context bar and selecting "**Effects**" will provide further options in the left sidemenu. ![](https://support.optisigns.com/hc/article_attachments/41677774773779) |
 
 ## Adding QR Code to your sign
 
@@ -129,7 +129,7 @@ You can create QR code for variety type of actions, here are some good examples 
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/41677809144083) | ![](https://support.optisigns.com/hc/article_attachments/41677774777747) |
 
 ## Create your own templates to share with your team
 
@@ -141,7 +141,7 @@ This will make a copy of your current design and set it as template. Now other u
 
 | **Designer 1.0** | **Designer 2.0** |
 | --- | --- |
-|  |  |
+| ![](https://support.optisigns.com/hc/article_attachments/41677774780819) | ![](https://support.optisigns.com/hc/article_attachments/41677809150739) |
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
 

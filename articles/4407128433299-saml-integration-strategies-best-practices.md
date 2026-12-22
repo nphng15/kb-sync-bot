@@ -48,11 +48,11 @@ The mapping should be like below:
 
 | **OKTA** | **ENTRA** |
 | --- | --- |
-| mceclip3.png | For Entra, your "Group Name" within OptiSigns corresponds to your "Object ID" within Entra. See [our article](https://support.optisigns.com/hc/en-us/articles/4407252213395-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD#AssignMap) for more information. |
+| ![mceclip3.png](https://support.optisigns.com/hc/article_attachments/4407128634643) | For Entra, your "Group Name" within OptiSigns corresponds to your "Object ID" within Entra. See [our article](https://support.optisigns.com/hc/en-us/articles/4407252213395-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD#AssignMap) for more information. ![](https://support.optisigns.com/hc/article_attachments/48859309419667) |
 
 With this set up, let's say a user belongs to Marketing West Coast. You want to move them to Marketing East Coast. Simply update your IDP and move them from West Coast to East Coast. The next time they log in to OptiSigns, that will be reflected and they will belong to the Marketing West Coast team and can only see that content in OptiSigns.
 
-For more on User Management, see our article on [**Teams and Folder Security**](https://support.optisigns.com/hc/en-us/articles/43657735780627-User-Management-Example-Chain-Restaurant-or-Retail-Store-with-Multiple-Locations)in OptiSigns.
+For more on User Management, see our article on [**Teams and Folder Security**](https://support.optisigns.com/hc/en-us/articles/43657735780627-User-Management-Example-Chain-Restaurant-or-Retail-Store-with-Multiple-Locations) in OptiSigns.
 
 #### 2) As Authentication Service Only
 

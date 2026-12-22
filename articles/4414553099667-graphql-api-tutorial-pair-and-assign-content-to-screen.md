@@ -68,7 +68,9 @@ mutation {
 
 ![](https://support.optisigns.com/hc/article_attachments/36564341504915)
 
-**Previous Article - [Get Started](https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started)Next Article - [Tutorial: Create, Update, Add, Remove Items from Playlists](https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists)**
+**Previous Article - [Get Started](https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started)**
+
+**Next Article - [Tutorial: Create, Update, Add, Remove Items from Playlists](https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists)**
 
 ## Related Articles
 

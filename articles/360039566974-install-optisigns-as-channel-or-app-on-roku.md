@@ -22,7 +22,9 @@ The OptiSigns channel turns a Roku device or Roku TV into a digital signage play
 
 Roku has a lot of platform restrictions. For better compatibility and reliability, we recommend a dedicated player such as the [OptiSigns Android Stick Player](https://links.optisigns.com/szzk), or a [Windows, Mac or Linux](https://www.optisigns.com/download) device.
 
-> **NOTE**Since the Roku OS 12.0.0 update, Roku is stricter about power management and screensavers.
+> **NOTE**
+>
+> Since the Roku OS 12.0.0 update, Roku is stricter about power management and screensavers.
 
 ## Choose How to Run OptiSigns on Roku
 
@@ -113,7 +115,9 @@ The player changes to show **Paired**. When you assign content to the screen, th
 
 The Roku channel doesn't open by itself when the Roku turns on. To have OptiSigns start on its own, also set it as your Roku screensaver. See [How to Install OptiSigns as Screensaver on Roku](https://support.optisigns.com/hc/en-us/articles/1500002383502).
 
-> **NOTE**As a screensaver, OptiSigns plays images only.
+> **NOTE**
+>
+> As a screensaver, OptiSigns plays images only.
 
 ## Turn Off the Clicking Sound
 

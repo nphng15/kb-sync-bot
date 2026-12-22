@@ -85,7 +85,9 @@ When we perform this Mutation, we can switch over to where our Subscription is L
 
 ![](https://support.optisigns.com/hc/article_attachments/36558469955603)
 
-**Previous Article - [Error Handling](https://support.optisigns.com/hc/en-us/articles/4414564078995-Error-Handling)Next Article - [API Reference](https://support.optisigns.com/hc/en-us/articles/4414558392339-API-Reference)**
+**Previous Article - [Error Handling](https://support.optisigns.com/hc/en-us/articles/4414564078995-Error-Handling)**
+
+**Next Article - [API Reference](https://support.optisigns.com/hc/en-us/articles/4414558392339-API-Reference)**
 
 ## Related Articles
 

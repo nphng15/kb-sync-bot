@@ -16,7 +16,9 @@ In this guide, we'll walk you through how to adjust the GPU memory on your Raspb
 
 ![2.png](https://support.optisigns.com/hc/article_attachments/31634726859539)
 
-3. Select **Performance Options.![3.png](https://support.optisigns.com/hc/article_attachments/31634705160723)**
+3. Select **Performance Options.**
+
+**![3.png](https://support.optisigns.com/hc/article_attachments/31634705160723)**
 
 4. Select **GPU Memory**.
 

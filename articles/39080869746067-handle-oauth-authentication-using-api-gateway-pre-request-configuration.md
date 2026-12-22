@@ -6,7 +6,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/39080869746067-Hand
 
 OptiSigns API Gateway allows for OAuth authentication via Pre-request. This gives users the capability to consume API that requires OAuth authentication or similar.
 
-To get started, you'll need to set up an API request. Hover over **Account Name → More→** Click **DataSources**:
+To get started, you'll need to set up an API request. Hover over **Account Name → More →** Click **DataSources**:
 
 ![how to navigate to datasource](https://support.optisigns.com/hc/article_attachments/39080869728915)
 
@@ -14,7 +14,7 @@ From there, hit **Add Request**.
 
 ![datasources add request button](https://support.optisigns.com/hc/article_attachments/39080900410515)
 
-Create a **GETRequest** and input your API endpoint, then click **Pre-request:**
+Create a **GET Request** and input your API endpoint, then click **Pre-request:**
 
 ![optisigns api request form pre-request](https://support.optisigns.com/hc/article_attachments/39080869729555)
 

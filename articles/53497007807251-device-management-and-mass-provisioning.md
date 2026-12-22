@@ -42,7 +42,7 @@ Clicking on any device on the list will open up a more in-depth field on the rig
 
 | **OptiSigns Devices** | **Other Devices** |
 | --- | --- |
-| Device panel for an OptiSigns device, showing remote command buttons and the Overview tab | Device panel for a non-OptiSigns device, showing Device Info only |
+| ![Device panel for an OptiSigns device, showing remote command buttons and the Overview tab](https://support.optisigns.com/hc/article_attachments/53496976220307) | ![Device panel for a non-OptiSigns device, showing Device Info only](https://support.optisigns.com/hc/article_attachments/53496976224787) |
 
 Non-OptiSigns devices are still able to see Device Info and the Activity Tabs. For the purposes of this article, we will assume you are using an OptiSigns device, and go over each area in turn.
 

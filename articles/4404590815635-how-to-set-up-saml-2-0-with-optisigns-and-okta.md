@@ -160,7 +160,7 @@ It's likely you've signed on through your Branded Portal, using a URL similar to
 https://app.optisigns.com/signIn/<accountId>
 ```
 
-You'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit→Advanced→More**.
+You'll first need to find your OptiSigns Account ID. To do this, simply find a paired screen, and hit **Edit → Advanced → More**.
 
 ![edit screen advanced more](https://support.optisigns.com/hc/article_attachments/38962229904659)
 

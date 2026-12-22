@@ -27,11 +27,11 @@ Go to **Engage** tab → Click on **'New App'**
 
 ![](https://support.optisigns.com/hc/article_attachments/31373400777747)
 
-Select **'Touch Screen Kiosks'→Select App**
+Select **'Touch Screen Kiosks' →  Select App**
 
 ![](https://support.optisigns.com/hc/article_attachments/27030302640403)
 
-Select **'Kiosk Designer Pro'→ Next →Build**
+Select **'Kiosk Designer Pro' → Next → Build**
 
 ![](https://support.optisigns.com/hc/article_attachments/27030302684051)
 

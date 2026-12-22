@@ -38,7 +38,7 @@ This method is more suitable if you are assigning content on specific screens an
 
 This method allows the user to apply more conditions when pushing content to screens. You can access the Push to Screens button in multiple areas:
 
-- **Files/Assets:** Go to the Files/Assets page  → Click on the 3 Vertical Dots → Select the Push To Screens
+- **Files/Assets:** Go to the Files/Assets page → Click on the 3 Vertical Dots → Select the Push To Screens
 - **Playlists:** Go to the Playlist page → Select the Push to Screens Button
 - **Schedules:** Go to the Schedules page → Select the Push to Screens button
 - **Split Screen app:** Open a Split Screen app → Select the Push to Screens in the top right corner

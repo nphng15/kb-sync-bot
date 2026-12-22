@@ -45,7 +45,9 @@ While **Always show new posts** is on, every new post appears on your screens au
 
 Click **Save** in the app settings to keep the change.
 
-> **TIP**In the Google Reviews app, this setting is called **Always Show New Reviews**, and the button next to it is labeled **Moderation**. In the Facebook Page app, the button is also labeled **Moderation**.
+> **TIP**
+>
+> In the Google Reviews app, this setting is called **Always Show New Reviews**, and the button next to it is labeled **Moderation**. In the Facebook Page app, the button is also labeled **Moderation**.
 
 ## Review Posts
 

@@ -131,8 +131,8 @@ Examples (Assuming 3 USB drives named USB1, USB2, USB3, and an SD card named SDC
 | **Devices connected** | **Local Folder path on the Pro player** | **Local Folder path on the Promax player** |
 | --- | --- | --- |
 | 1 USB Connected | /home/optisigns/external/USB1-sdb1 | /home/optisigns/external/USB1-sda1 |
-| 2 USBs Connected | /home/optisigns/external/USB1-sdb1  /home/optisigns/external/USB2-sdc1 | /home/optisigns/external/USB1-sda1  /home/optisigns/external/USB2-sdb1 |
-| 3 USBs Connected | /home/optisigns/external/USB1-sdb1  /home/optisigns/external/USB2-sdc1  /home/optisigns/external/USB3-sdd1 | /home/optisigns/external/USB1-sda1  /home/optisigns/external/USB2-sdb1  /home/optisigns/external/USB3-sdc1 |
+| 2 USBs Connected | /home/optisigns/external/USB1-sdb1 /home/optisigns/external/USB2-sdc1 | /home/optisigns/external/USB1-sda1 /home/optisigns/external/USB2-sdb1 |
+| 3 USBs Connected | /home/optisigns/external/USB1-sdb1 /home/optisigns/external/USB2-sdc1 /home/optisigns/external/USB3-sdd1 | /home/optisigns/external/USB1-sda1 /home/optisigns/external/USB2-sdb1 /home/optisigns/external/USB3-sdc1 |
 | SD card connectd | /home/optisigns/external/SDCARD-mmcblk0p1 |
 
 ## Related Articles

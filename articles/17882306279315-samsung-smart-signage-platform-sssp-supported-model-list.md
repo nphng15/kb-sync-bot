@@ -12,15 +12,19 @@ The article will show you the list of Samsung Smart Signage Platform (SSSP) mode
 
 - **Basic (QBC)
   QBC:** QB43C, QB50C, QB55C, QB65C, QB75C, QB85C
-- **Mid-range (QMC)QMC:** QM43C, QM50C, QM55C, QM65C, QM75C, QM85C
+- **Mid-range (QMC)**
+  **QMC:** QM43C, QM50C, QM55C, QM65C, QM75C, QM85C
 - **High-end (QHC)
   QHC:** QH43C, QH50C, QH55C, QH65C, QH75C
 
 ### SSSP10 Tizen -2022-
 
-- **Basic (QBB)QBB:** QB43B, QB50B, QB55B, QB65B, QB75B.
-- **Mid-range (QMB)QMB:** QM43B, QM50B, QM55B, QM65B, QM75B.
-- **High-end (QHB)QHB:** QH43B, QH50B, QH55B, QH65B, QH75B.
+- **Basic (QBB)**
+  **QBB:** QB43B, QB50B, QB55B, QB65B, QB75B.
+- **Mid-range (QMB)**
+  **QMB:** QM43B, QM50B, QM55B, QM65B, QM75B.
+- **High-end (QHB)**
+  **QHB:** QH43B, QH50B, QH55B, QH65B, QH75B.
 
 ### SSSP6 Tizen -2018-
 
@@ -37,7 +41,8 @@ The article will show you the list of Samsung Smart Signage Platform (SSSP) mode
   **QMN:** QM43N, QM49N, QM55N, QM65N, QM75N, QM85N, QM98N.
   **QMT:** QM98T.
   **QMT-B:** QM98T-B.
-- **High-end (QH)QHR:** QH43R, QH50R, QH55R, QH65R, QH75R.
+- **High-end (QH)**
+  **QHR:** QH43R, QH50R, QH55R, QH65R, QH75R.
 - **Window Display (OM):
   OMN:**OM46N, OM55N.
   **OMN-D:** OM46N-D, OM55N-D.

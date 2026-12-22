@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/28598173096723-How-
 
 ### Do you want your screen to automatically turn on and off according to a schedule to save time and energy? Operational Schedule, an all-in-one feature, makes this easier than ever before!
 
-> Use CaseIn a corporate office setting, this feature can be employed to control the power, volume, and brightness settings of digital displays across multiple conference rooms and common areas, ensuring they operate only during designated business hours or specific events.
+> Use Case
+>
+> In a corporate office setting, this feature can be employed to control the power, volume, and brightness settings of digital displays across multiple conference rooms and common areas, ensuring they operate only during designated business hours or specific events.
 
 **In this article:**
 
@@ -58,7 +60,7 @@ For more on Schedules, see our article on [**Creating and Using Schedules**](htt
 
 **3.**If **Default Schedule** is selected, the time and days can adjusted by clicking **Edit**.
 
-> **Note:*Advanced Scheduling** will allow you to create your own schedule.*
+> **Note:** ***Advanced Scheduling** will allow you to create your own schedule.*
 
 ![Operational Schedule dialog in simple mode, showing Active Days and Active Hours](https://support.optisigns.com/hc/article_attachments/55337755008531)
 

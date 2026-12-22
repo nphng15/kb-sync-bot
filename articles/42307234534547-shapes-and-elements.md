@@ -97,12 +97,16 @@ Here, choose between preset colors, colors already used in this design, or throu
 6. **Code Switcher** - Switch between [hexademical](https://htmlcolorcodes.com/), [RGB](https://www.rapidtables.com/web/color/RGB_Color.html), and [HSLA](https://www.w3schools.com/html/html_colors_hsl.asp) color codes
 7. **Previous Colors Used**
 
-> **NOTE**The **Opacity/Transparency Slider** applies to whichever element the color picker is being applied to, be that shape, text, background, or any of the other areas a color picker can be used.
+> **NOTE**
+>
+> The **Opacity/Transparency Slider** applies to whichever element the color picker is being applied to, be that shape, text, background, or any of the other areas a color picker can be used.
 
 The **Color Drop Tool** lets you choose any color easily.
 
 ![chrome_Aq5bpPMdTr.gif](https://support.optisigns.com/hc/article_attachments/42338341480851)
-> **NOTE**The Color Picker is not available on certain browsers.
+> **NOTE**
+>
+> The Color Picker is not available on certain browsers.
 
 ### Background
 
@@ -140,14 +144,16 @@ Here, choose how the image will be scaled. There are three options:
 - **Stretch** - Stretches the image to fill the entire screen.
 - **Zoom** - Zooms in on the image to fill up the entire screen. Not recommended for small images on large displays, as this will create blurriness.
 
-> **NOTE**If a URL is provided, the **Scale** option will not appear. Only selecting a File/Asset will provide this option.
+> **NOTE**
+>
+> If a URL is provided, the **Scale** option will not appear. Only selecting a File/Asset will provide this option.
 
 Expanding the **Settings** section will provide these options for your URL or Asset:
 
 ![](https://support.optisigns.com/hc/article_attachments/42307250844819)
 
 - **Duration (seconds) -** When the link is clicked or tapped, how long the link or asset will display before returning to the main design.
-- **Preload-** When checked, the website or image will load when the design does. This reduces the amount of time it takes for the website to pop up when the link is clicked. However, having numerous links needing to load may cause lag.
+- **Preload -** When checked, the website or image will load when the design does. This reduces the amount of time it takes for the website to pop up when the link is clicked. However, having numerous links needing to load may cause lag.
 
 Expanding the **Close & Nav Bar Styler** section will provide these options for your URL or Asset:
 
@@ -157,7 +163,7 @@ This section refers to the button that will appear on your screens when it is pu
 
 ![](https://support.optisigns.com/hc/article_attachments/42307234479891)
 
-- **Icon Position -** Shows where this icon will appear. Defaults toBottom Center, but can be placed anywhere along the top or bottom, or turned off entirely.
+- **Icon Position -** Shows where this icon will appear. Defaults to Bottom Center, but can be placed anywhere along the top or bottom, or turned off entirely.
 - **Icon Style -** Allows you to set the styling of the icon. Choose from Label, Solid, Round, or Default (see above)
 - **Icon Size -** Allows you to change the icon’s size. Choose from Small, Medium, Large, or Default (see above)
 - **Icon Color** - Change the hexadecimal HTML color of the icon to better fit your design.
@@ -175,7 +181,7 @@ Selecting the **Settings** button will open the **Data Mapping** section on the 
 
 ![](https://support.optisigns.com/hc/article_attachments/42307250848915)
 
-Hitting **Make Data Mapping** allows you to make the selected shape or element dynamic, mapped to one of your existing DataSources. See our article on [**Dynamic DataSources with OptiSync**](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync)for more information.
+Hitting **Make Data Mapping** allows you to make the selected shape or element dynamic, mapped to one of your existing DataSources. See our article on [**Dynamic DataSources with OptiSync**](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync) for more information.
 
 ### Effects
 
@@ -211,7 +217,9 @@ This can be adjusted to a slider. Shown below is half opacity:
 
 ![](https://support.optisigns.com/hc/article_attachments/42307234490131)
 
-> **NOTE**The **Opacity** slider applies to the ***entire selected element*** as opposed to just the shape or background. To change the Opacity of the shape or background, do so through the color picker.
+> **NOTE**
+>
+> The **Opacity** slider applies to the ***entire selected element*** as opposed to just the shape or background. To change the Opacity of the shape or background, do so through the color picker.
 
 Expanding the **Outline** section allows you to add an outline to the shape or element, but not the background.
 

@@ -73,6 +73,8 @@ You can assign the newly created wall to your screen by going to Screens, click 
 
 You can put the created Google Docs in a Playlist, Schedule too.
 
-> **IMPORTANT NOTE**Make sure your asset file size **does not exceed 10MB**. If it does, it will only display a black screen.
+> **IMPORTANT NOTE**
+>
+> Make sure your asset file size **does not exceed 10MB**. If it does, it will only display a black screen.
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

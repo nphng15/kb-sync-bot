@@ -74,7 +74,7 @@ You can drag files from your File Explorers or Finders here. Or connect with you
 
 You can hover on the file and click the three dots of the file. Then select **Duplicate Asset**
 
-##
+![](https://support.optisigns.com/hc/article_attachments/18804681446291)
 
 The asset will be duplicated with copy of ... (original file name)
 

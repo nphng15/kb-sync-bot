@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/1500005888781-How-t
 
 ### Turn your ideas into striking designs effortlessly with Canva, a versatile graphic design tool. Follow this guide to learn how to bring your screens to life with Canva.
 
-> **Use Case**A local café uses Canva to design and display its digital menu boards, updating the design in Canva, which updates their screens automatically. This visual approach not only attracts more foot traffic with its vibrant display but also helps in effectively communicating the café's brand and seasonal offerings.
+> **Use Case**
+>
+> A local café uses Canva to design and display its digital menu boards, updating the design in Canva, which updates their screens automatically. This visual approach not only attracts more foot traffic with its vibrant display but also helps in effectively communicating the café's brand and seasonal offerings.
 
 **In this article:**
 
@@ -44,7 +46,9 @@ After downloading your chosen file type, you can upload it to OptiSigns.
 
 **2.** Go to your [**Files/Assets Page.**](https://app.optisigns.com/app/assetManagement)
 
-**3.** Click **Apps** → Search for **Canva.4.** Click **Option 1 → Export & Upload**, then **Drag and drop** or **Upload** your file.
+**3.** Click **Apps** → Search for **Canva.**
+
+**4.** Click **Option 1 → Export & Upload**, then **Drag and drop** or **Upload** your file.
 
 ![Canva Option 1: Export & Upload screen with the file drop zone highlighted](https://support.optisigns.com/hc/article_attachments/56024375028371)
 
@@ -70,7 +74,9 @@ To use the Canva Embedded link, start by navigating to your selected design on C
 
 **3.** In the OptiSigns portal, select the **Canva app**.
 
-**4.** Click **Option 2: Live Embed5.** Name your app to easily find it in your asset library later.
+**4.** Click **Option 2: Live Embed**
+
+**5.** Name your app to easily find it in your asset library later.
 
 **6.** Paste the **HTML embed code** inside the **Embed Code** text box to enable automatic updates.
 
@@ -80,7 +86,9 @@ To use the Canva Embedded link, start by navigating to your selected design on C
 
 Now, your Canva design will automatically update and is ready to push to your screens!
 
-> **Why use embedded links from Canva?**Using embedded links from Canva for automatic updates streamlines content management by instantly reflecting any changes made in Canva on your displays. This process eliminates the need for manual updates, enhancing efficiency and reducing error potential. It also ensures consistency across multiple displays, maintaining uniformity in branding and information sharing.
+> **Why use embedded links from Canva?**
+>
+> Using embedded links from Canva for automatic updates streamlines content management by instantly reflecting any changes made in Canva on your displays. This process eliminates the need for manual updates, enhancing efficiency and reducing error potential. It also ensures consistency across multiple displays, maintaining uniformity in branding and information sharing.
 
 ## Auto-Advancing Live Embed Canva Slides with OptiSigns' Playlist
 

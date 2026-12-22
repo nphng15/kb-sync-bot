@@ -30,7 +30,7 @@ In this guide, we’ll give very high level instructions on how to make several 
 
 **![example of a weekly event schedule created using optisync](https://support.optisigns.com/hc/article_attachments/33468569053459)**
 
-#### Monthly: example of a weekly event schedule created using optisync
+#### Monthly: ![example of a weekly event schedule created using optisync](https://support.optisigns.com/hc/article_attachments/33468600300819)
 
 #### Split Screen:
 
@@ -93,11 +93,11 @@ Within the settings of your Google Sheet, please ensure Recalculation is on (e.g
 
 ![google sheets tutorial image with Calculation highlighted and red arrow pointing at On change and every minute option](https://support.optisigns.com/hc/article_attachments/33468569084819)
 
-You can access this in your Google Sheet by selecting **File→Settings→Calculation.**
+You can access this in your Google Sheet by selecting **File → Settings → Calculation.**
 
 All the “Event Over?” column does is check whether or not the event time has passed with a simple yes or no. When this screenshot was taken, it was between 1:00 and 3:30, so the first event to be shown should be “Rowing,” followed by “Surrender Yoga.”
 
-To do this, we’ll make use of the **DataSourceFilter**.
+To do this, we’ll make use of the **DataSource Filter**.
 
 To get started, highlight the data you want to filter, then hit **Settings.** Then, hit the **Filter** option under your DataSource.
 

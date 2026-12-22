@@ -16,7 +16,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagg
 
 Tagging is an essential tool for keeping your content and screens organized. They can be applied to any asset to allow for seamless sorting, and applied to screens to help identify screen location, screen type, hardware, and far more.
 
-> **NOTE**Asset and screen tagging are distinct from [**content tags in playlists**](https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist).
+> **NOTE**
+>
+> Asset and screen tagging are distinct from [**content tags in playlists**](https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist).
 
 ## Screen Tagging
 
@@ -73,7 +75,9 @@ To do this, select the **Target**to say **Tag Rules**on the Push to Screens tab
 
 ![firefox_Cnp46Hnyhc.jpg](https://support.optisigns.com/hc/article_attachments/39406606002195)
 
-Hit **New:![firefox_GcChrnf831.jpg](https://support.optisigns.com/hc/article_attachments/39406610743827)**
+Hit **New:**
+
+**![firefox_GcChrnf831.jpg](https://support.optisigns.com/hc/article_attachments/39406610743827)**
 
 This will bring up the Screen Tag Rule screen:
 
@@ -95,7 +99,9 @@ You'll then be able to select this Tag Rule on the Push to Screens tab, and use 
 
 Screen tags can also be used by OptiSigns Remote Commands to send direct commands to multiple screens at a time. This can be anything from forcing an update to changing the content displaying on screen.
 
-> **NOTE**Remote Commands can only be used by **Pro Plus** subscribers or above.
+> **NOTE**
+>
+> Remote Commands can only be used by **Pro Plus** subscribers or above.
 
 For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices).
 

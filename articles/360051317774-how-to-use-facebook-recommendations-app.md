@@ -21,7 +21,6 @@ Then log on to our portal: <http://app.optisigns.com/>
 Go to Files/Assets, Click on "App", and Click Facebook Recommendation.
 
 ![mceclip1.png](https://support.optisigns.com/hc/article_attachments/1500019424381)
-
 Click "Continue with Facebook" and sign in with your credentials.
 ![mceclip1.png](https://support.optisigns.com/hc/article_attachments/360081683913)
 

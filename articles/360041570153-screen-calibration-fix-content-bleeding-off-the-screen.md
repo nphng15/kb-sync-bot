@@ -28,7 +28,9 @@ When you're done, click **Apply**. Click **Cancel** to leave without changing an
 
 ![OptiSigns calibration screen with arrows at each edge, the horizontal and vertical sliders, and the Apply button](https://support.optisigns.com/hc/article_attachments/57232034408723)
 
-> **TIP**The switch next to **Calibrate Display** shows whether calibration is on. Turn it off to go back to the normal, uncalibrated size.
+> **TIP**
+>
+> The switch next to **Calibrate Display** shows whether calibration is on. Turn it off to go back to the normal, uncalibrated size.
 
 ## Calibrate on Amazon Fire TV
 
@@ -46,7 +48,9 @@ Select **Display**.
 
 Select **Calibrate Display**. On the calibration screen, press up and down on your remote until the arrows are completely visible, then select **Accept**.
 
-> **NOTE**The Fire TV HD can't calibrate its display. See [Check Your TV's Settings](https://support.optisigns.com/hc/en-us/articles/360041570153-Screen-Calibration-Fix-Content-Bleeding-off-the-Screen#CheckYourTVsSettings) instead.
+> **NOTE**
+>
+> The Fire TV HD can't calibrate its display. See [Check Your TV's Settings](https://support.optisigns.com/hc/en-us/articles/360041570153-Screen-Calibration-Fix-Content-Bleeding-off-the-Screen#CheckYourTVsSettings) instead.
 
 For everything else about running OptiSigns on a Fire TV, see [How to Set Up OptiSigns on Amazon Fire TV](https://support.optisigns.com/hc/en-us/articles/360016174554).
 

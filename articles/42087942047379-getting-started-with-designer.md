@@ -95,7 +95,9 @@ You can also create a New Folder here if needed.
 
 **Save -** Saves your Design asset. This will overwrite any earlier versions of the asset, unless you give it another name.
 
-> **NOTE**Hitting **Save** with a blank design triggers a warning letting you know you are saving a blank design. The design will not save.
+> **NOTE**
+>
+> Hitting **Save** with a blank design triggers a warning letting you know you are saving a blank design. The design will not save.
 
 ![empty design saved notification](https://support.optisigns.com/hc/article_attachments/42087941863315)
 
@@ -302,7 +304,7 @@ In order to add animations, you’ll need to select an element of your design. T
 
 ![page animations example](https://support.optisigns.com/hc/article_attachments/42087941949587)
 
-There are numerous options for adding Animations to your design. For more information on this, see our [**Animations**](https://support.optisigns.com/hc/en-us/articles/42305104960147-Animation)article.
+There are numerous options for adding Animations to your design. For more information on this, see our [**Animations**](https://support.optisigns.com/hc/en-us/articles/42305104960147-Animation) article.
 
 ### Preview and Push to Screens
 
@@ -334,7 +336,9 @@ This gives you the option to Keep Editing, Discard Changes, or Save Changes and 
 
 The **Undo** option does what it says on the tin - it undoes the last action. If this button is pushed in error, the **Redo** button will fix it.
 
-> **NOTE**The Undo command can also be performed using **CTRL+Z** on a Windows machine or **Cmd+Z** on a Mac. Redo can be performed using **CTRL+Y** on Windows or **Cmd+SHIFT+Z** on Mac.
+> **NOTE**
+>
+> The Undo command can also be performed using **CTRL+Z** on a Windows machine or **Cmd+Z** on a Mac. Redo can be performed using **CTRL+Y** on Windows or **Cmd+SHIFT+Z** on Mac.
 
 ## Toolbar - Positioning
 
@@ -417,7 +421,9 @@ To go back to the old 1.0 version of Designer, simply click the **Use Designer 1
 
 ![designer 1.0 option](https://support.optisigns.com/hc/article_attachments/42087941992211)
 
-> **NOTE**Designer 1.0 is planned to be obsoleted by end-of-year 2025, and all designs created going forward will use Designer 2.0.
+> **NOTE**
+>
+> Designer 1.0 is planned to be obsoleted by end-of-year 2025, and all designs created going forward will use Designer 2.0.
 
 ## Related Articles
 

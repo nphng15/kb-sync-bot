@@ -37,8 +37,6 @@ You can download the Backup Codes.
 
 You can turn off the **Authentication App** at any time, you can just click the "**Turn Off**" button.**Enable**
 
-####
-
 #### 2) Text Message (SMS)
 
 Enter the phone number that you would like to use.

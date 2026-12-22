@@ -23,7 +23,7 @@ If there's no dedicated app, and the site has a normal login page, use [**Web Sc
 
 If the login process requieres multi-factor authentication (MFA) on several screens, you have a mix of device types, or the report is slow to load, use [**Secured Dashboard**](https://support.optisigns.com/hc/en-us/articles/19589190970771).
 
-The site asks for a username and password in a browser pop-up, use the [**Website app**](https://support.optisigns.com/hc/en-us/articles/360016382473) with the sign-in details in the URL.
+The site asks for a username and password in a browser pop-up,  use the [**Website app**](https://support.optisigns.com/hc/en-us/articles/360016382473) with the sign-in details in the URL.
 
 Let's get started.
 

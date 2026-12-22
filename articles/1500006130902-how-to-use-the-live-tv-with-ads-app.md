@@ -2,7 +2,9 @@
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App
 
-> **NOTE**This feature is available to subscribers with an **Engage plan** or above.
+> **NOTE**
+>
+> This feature is available to subscribers with an **Engage plan** or above.
 
 The Live TV with Ads app allows you to pop in ads of your choice on top of on going live TV.
 

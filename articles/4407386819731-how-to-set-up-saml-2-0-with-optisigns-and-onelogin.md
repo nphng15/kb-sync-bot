@@ -114,7 +114,9 @@ The first row, **\*Unmapped users/groups\***, decides what happens to users whos
 
 ![Unmapped users/groups row with No Team (Disable) selected as the team](https://support.optisigns.com/hc/article_attachments/57179082951699)
 
-> **NOTE**If you map a group to a team and later delete that team, new users from that group get No Team and must ask you to assign one.
+> **NOTE**
+>
+> If you map a group to a team and later delete that team, new users from that group get No Team and must ask you to assign one.
 
 ## Send Names and Groups from OneLogin
 

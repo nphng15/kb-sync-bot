@@ -6,11 +6,11 @@ OptiSigns Admin Mobile App is a powerful tool that allows you to control your Op
 
 This guide will walk you through the steps to effectively use the app's remote control feature.
 
-> **Note:**The Remote Control feature on the OptiSigns Admin Mobile app is only available on OptiSigns players.
+> **Note:**
+>
+> The Remote Control feature on the OptiSigns Admin Mobile app is only available on OptiSigns players.
 
-####
-
-#### 20230816-191704.png
+![20230816-191704.png](https://support.optisigns.com/hc/article_attachments/30943323519123)
 
 To learn more about our Mobile Admin App, please visit [our guide.](https://support.optisigns.com/hc/en-us/articles/30003143806099)
 
@@ -50,7 +50,7 @@ We recommend using this method as it is the fastest and easiest way to connect a
 1. Navigate to the **'Remote Control'** option in the Menu Bar on the top left.
    - You will see a list of available devices.
 2. **Select the device** you want to control.
-3. Follow the on-screen instructions to **pairyoursmartphone** with the OptiSigns device.
+3. Follow the on-screen instructions to **pair your smartphone** with the OptiSigns device.
    - If the device does not appear, ensure it is powered on and within range.
 
 [Video: Video](https://www.canva.com/design/DAGHYbDBHfE/LxDFY9Patp9SlOUYykOKCw/view?embed)

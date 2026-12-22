@@ -57,7 +57,7 @@ Let's go over each configuration in detail:
 - **Check out flow**
   - **Automatic check-out interval (minutes) -** Set the time interval for automatic check-out. This feature comes in handy if you ever forget to manually check out a customer or prefer the system to handle check-out automatically on your behalf.
 - **SMS message type** - Choose an SMS message type to be sent to the customer after they have checked out.
-  - Thank You - Customers will get an SMS with a link to leave a Google review, sent to the phone number they provided during check-in.
+  - ****Thank You**** - Customers will get an SMS with a link to leave a Google review, sent to the phone number they provided during check-in.
 
 ![](https://support.optisigns.com/hc/article_attachments/23863025847187)
 
@@ -96,7 +96,9 @@ You can go to [Engage Hub setting](https://app.optisigns.com/app/crm-management)
 
 - **Dashboard**
 - **Visitor log**
-- **SettingsEngage Hub Dashboard**
+- **Settings**
+
+**Engage Hub Dashboard**
 
 ![](https://support.optisigns.com/hc/article_attachments/24134409892755)
 
@@ -104,7 +106,9 @@ Customize the date range to explore visitor trends, interaction tracking, and re
 
 You can also review check-in and analytics on check-in activities (i.e. who rated Positive, Negative experience, who has clicked on links to write a review, etc.)
 
-**Engage Hub Visitor Log![](https://support.optisigns.com/hc/article_attachments/24134425387923)**
+**Engage Hub Visitor Log**
+
+**![](https://support.optisigns.com/hc/article_attachments/24134425387923)**
 
 In the visitor log, users can efficiently manage visitor data with a range of features:
 
@@ -114,7 +118,9 @@ In the visitor log, users can efficiently manage visitor data with a range of fe
 - **Status Indicators**: Quickly discern the status of each visitor, whether they have checked in or out, including SMS Status and Google Review Link interactions
 - **SMS Control**: Admins have the flexibility to toggle SMS sending preferences on or off based on needs.
 
-**Engage Hub SettingsDefault Settings:** These mirror the configurations you set in your app settings earlier.
+**Engage Hub Settings**
+
+**Default Settings:** These mirror the configurations you set in your app settings earlier.
 
 **Notifications**: These settings are for your SMS message settings  -
 

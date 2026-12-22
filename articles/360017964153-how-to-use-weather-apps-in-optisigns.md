@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360017964153-How-to
 
 #### Wanting to keep your customers, employees, or visitors up-to-date with weather forecasts? OptiSigns has a Weather App, offering numerous options to customize your screens with current weather updates. In the sections below, we'll walk you through each of these weather apps and how to set them up in your OptiSigns portal.
 
-> Use CaseAn outdoor adventure company could display up-to-date weather forecasts on digital signs in their lobby, allowing customers to quickly check conditions before booking hiking, camping, or other outdoor excursions. The Weather Wall app's regularly updated forecasts ensure the company always has the latest information to share, improving the customer experience.
+> Use Case
+>
+> An outdoor adventure company could display up-to-date weather forecasts on digital signs in their lobby, allowing customers to quickly check conditions before booking hiking, camping, or other outdoor excursions. The Weather Wall app's regularly updated forecasts ensure the company always has the latest information to share, improving the customer experience.
 
 **In this article:**
 
@@ -106,15 +108,15 @@ To enhance the user experience with the Weather Wall app, we have added the City
 
 ![The rendered weather preview: a sun icon, the temperature, and daily forecast icons](https://support.optisigns.com/hc/article_attachments/55251687028627)
 
-### Cold weather icon: a pale blue sun and snowflake badge
+![Cold weather icon: a pale blue sun and snowflake badge](https://support.optisigns.com/hc/article_attachments/40206389648147)
 
 **Cold Weather -** This icon displays if the temperature is <=58°F
 
-### Mild weather icon: a yellow and magenta sun and snowflake badge
+![Mild weather icon: a yellow and magenta sun and snowflake badge](https://support.optisigns.com/hc/article_attachments/40206380453011)
 
 **Mild Weather -** This icon displays if the temperature is between 59°F and 85°F.
 
-### Hot weather icon: an orange sun and snowflake badge
+![Hot weather icon: an orange sun and snowflake badge](https://support.optisigns.com/hc/article_attachments/40206380453651)
 
 **Hot Weather**- This icon displays if the temperature is >=86°F.
 
@@ -159,7 +161,9 @@ Then fill out the information in the Windy app:
 
 After setting up your information, click **Save** to add your Windy app to your account. If you'd like to tailor it to your specific location, see our article on [how to use weather apps based on device location](https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-use-weather-app-based-on-devices-location).
 
-> **IMPORTANT**Occasionally when using the Windy app, a pop-up may appear on screen. If this happens more than you would like, you can use our in-house [**Weather Radar** app](https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App).
+> **IMPORTANT**
+>
+> Occasionally when using the Windy app, a pop-up may appear on screen. If this happens more than you would like, you can use our in-house [**Weather Radar** app](https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App).
 
 ## Push to Screens
 

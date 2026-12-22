@@ -27,7 +27,7 @@ You'll also need a Microsoft Account with these conditions:
 - Set up room mailboxes. See how to [here](https://docs.microsoft.com/en-us/microsoft-365/admin/manage/room-and-equipment-mailboxes?view=o365-worldwide) (section Set up room and equipment mailboxes). **Ensure** the Auto accept meeting request option is turned **On.**
 - If your Microsoft account lacks Global administrator access, you'll need to ask your Global administrator to delegate access for room resource’s calendar to your account by:
   1. Going to [Microsoft admin center.](https://admin.microsoft.com/adminportal)
-  2. Navigating to **Resources→Room & equipment**.
+  2. Navigating to **Resources → Room & equipment**.
 
      ![mceclip1.png](https://support.optisigns.com/hc/article_attachments/4406214340499)
   3. Click the room name and click **Edit** or **Show all** in Delegates section.
@@ -56,7 +56,7 @@ The below screen should then appear (with nothing filled in), along with a Previ
 
 ![](https://support.optisigns.com/hc/article_attachments/50258978907795)
 
-- **Name-** Name of your Microsoft Meeting Room Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
+- **Name -** Name of your Microsoft Meeting Room Wall, this is the name of the wall in your asset list. It will **not** be displayed on your screens.
 - **Rooms** - Select list of rooms you want to display. You can choose as many as you like.
 
 > **IMPORTANT**

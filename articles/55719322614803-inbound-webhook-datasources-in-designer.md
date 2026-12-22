@@ -28,7 +28,7 @@ Each Inbound Webhook DataSource runs in one of two display modes, which you choo
 
 ## What You'll Need
 
-- An OptiSigns **Pro Plus,Engage**, or **Enterprise** plan. Inbound Webhooks are part of Dynamic Data Mapping. On other plans, the DataSource panel shows "Dynamic Data Mapping is available for Pro Plus & Enterprise plan".
+- An OptiSigns **Pro Plus, Engage**, or **Enterprise** plan. Inbound Webhooks are part of Dynamic Data Mapping. On other plans, the DataSource panel shows "Dynamic Data Mapping is available for Pro Plus & Enterprise plan".
 - A design open in [Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379). The steps below are the same in the New Designer.
 - A system that can send an HTTP "POST" or "PUT" with a JSON body.
 

@@ -48,7 +48,9 @@ Type the pairing code shown on your screen into **Pair code**, then click **Pair
 
 ![Add Screen dialog with a pairing code typed in the Pair code field and the Pair button highlighted](https://support.optisigns.com/hc/article_attachments/57144348261779)
 
-> **TIP**Pairing codes are case-sensitive. If your player shows the code in lowercase, select **Use lowercase pairing code**.
+> **TIP**
+>
+> Pairing codes are case-sensitive. If your player shows the code in lowercase, select **Use lowercase pairing code**.
 
 Your screen changes to show that it's paired:
 

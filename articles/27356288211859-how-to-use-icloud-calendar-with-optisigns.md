@@ -48,7 +48,9 @@ Once authenticated you'll be prompted to enter the details of your calendar:![iC
   - Day - Listing the current day's event activity.
   - Week - Listing the current week's event activity
   - Month - Listing the current month's event activity
-- **Advanced Options:![iCloud Calendar Advanced options, from Only Show Ongoing and Upcoming Events to Language](https://support.optisigns.com/hc/article_attachments/27359206835731)**
+- **Advanced Options:**
+
+**![iCloud Calendar Advanced options, from Only Show Ongoing and Upcoming Events to Language](https://support.optisigns.com/hc/article_attachments/27359206835731)**
 
 - **Only Show Ongoing and Upcoming Events:** Toggle if you would like your calendar app not to display past events.
 - **List View:** (only available if you select Schedule as Display Mode)

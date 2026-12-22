@@ -37,7 +37,9 @@ To set up a video wall for use in the Video Wall app, you’ll need:
 - Up to four screens (ProMax, max 4K output) or three screens (Pro Player, max 1080p HD output)
 - HDMI/other connectors
 
-> **NOTE**The Video Wall App can ***only*** be used with the OptiSigns Pro or ProMax Player. It cannot be used in any other capacity.
+> **NOTE**
+>
+> The Video Wall App can ***only*** be used with the OptiSigns Pro or ProMax Player. It cannot be used in any other capacity.
 
 > **A NOTE ON PRICING**
 >
@@ -110,6 +112,7 @@ You’ll be prompted to select the number of screens and their orientation:
 ![](https://support.optisigns.com/hc/article_attachments/40326717838739)
 
 > **NOTE**
+>
 > **4 Screens**are only available using the **OptiSigns ProMax Player.**The regular Pro Player can handle 2 or 3 screens.
 
 Once selected, you’ll have a couple options: you can build a basic video wall, or create a continuous one.

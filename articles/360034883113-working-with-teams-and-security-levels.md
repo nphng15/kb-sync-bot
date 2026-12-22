@@ -5,7 +5,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360034883113-Workin
 With OptiSigns, you can set up Teams, invite other users / account members and set security levels.
 Team(like workspace) is built for segregation, all the resources (Screens, Assets, Users etc) in a team are segregated from other teams. Account owner will have access to all the teams, if you need to act as a global administrator and have access to all the teams, you can use the Super Admin role for that purpose.
 
-> **NOTE**Teams can only be added under the **Pro Plusplan**or above. Free and Standard plan users can still Add/Invite members to the Default team.
+> **NOTE**
+>
+> Teams can only be added under the **Pro Plus plan**or above. Free and Standard plan users can still Add/Invite members to the Default team.
 
 This article will guide you through how to work with Teams, and set security for your account.
 

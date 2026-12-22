@@ -19,9 +19,11 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/1500011891542-How-t
 
 Newer versions of Android will need you to allow **Unknown Source** downloads in order to successfully install the OptiSigns app. In this case, you know the source - it's us! - but your Android device may not recognize it. This will not be needed on every Android device, but it's best to do it just to be safe.
 
-> **NOTE**These instructions mainly apply to Android Oreo, Pie, 9.0, or later. For even more detailed instructions on Unknown Sources, [see how to install apps from unknown sources in Android](https://www.appaloosa.io/blog/guides/how-to-install-apps-from-unknown-sources-in-android).
+> **NOTE**
+>
+> These instructions mainly apply to Android Oreo, Pie, 9.0, or later. For even more detailed instructions on Unknown Sources, [see how to install apps from unknown sources in Android](https://www.appaloosa.io/blog/guides/how-to-install-apps-from-unknown-sources-in-android).
 
-To allow Unknown Source downloads, go to **Settings →Device Preferences → Security & restrictions.**
+To allow Unknown Source downloads, go to **Settings → Device Preferences → Security & restrictions.**
 
 ![android device preferences security & restrictions](https://support.optisigns.com/hc/article_attachments/36321849020179)
 
@@ -116,8 +118,6 @@ Click the **OptiSigns APK** file, then hit **Install.**
 Click the **Done** button.
 
 ![install optisigns apk](https://support.optisigns.com/hc/article_attachments/1500019431141)
-
-###
 
 ### That’s it!
 

@@ -70,7 +70,7 @@ Now, you should see that the OptiSigns Digital Signage app has been added to you
 
 Technically, your ChromeOS devices are now configured, and can be treated like any other screen in OptiSigns.
 
-If mass-provisioning, keep reading. If not, you can follow our [**Getting Started**](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)guide to pair the device in OptiSigns, upload content, then get your displays working!
+If mass-provisioning, keep reading. If not, you can follow our [**Getting Started**](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide) guide to pair the device in OptiSigns, upload content, then get your displays working!
 
 ## Mass Provisioning on ChromeOS Devices (optional)
 
@@ -141,7 +141,7 @@ Your JSON value will now appear in the field:
 
 Then click **Save**.
 
-Now your ChromeOS devices are provisioned. Your devices will pick up the policy at the next sync or restart. Follow our [**Getting Started**](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)guide to pair the device in OptiSigns, upload content, then get your displays working!
+Now your ChromeOS devices are provisioned. Your devices will pick up the policy at the next sync or restart. Follow our [**Getting Started**](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide) guide to pair the device in OptiSigns, upload content, then get your displays working!
 
 ## Adding OptiSigns Player to a Private Account
 

@@ -42,7 +42,7 @@ Enter your News Wall App information:
 - Name: Name of your News app, this is the name of the app in your asset list. It will **not** be displayed on your screens.
 - Country: Currently we support United States and United Kingdom news.
 - Category: Select the region and category that you want to focus on. You can check as many as you want.
-- Display Mode: Select Single Post View,Social Kiosk View, Social Wall View, or Timeline View. Click on the links to see a live example.
+- Display Mode: Select Single Post View, Social Kiosk View, Social Wall View, or Timeline View. Click on the links to see a live example.
 - Theme: Select Light or Dark Theme. You can also customize your background color if you select Custom.
 
 ![Theme set to Custom, showing the Background Color and Text Color fields](https://support.optisigns.com/hc/article_attachments/55264333073555)

@@ -4,7 +4,6 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/6605515731603-Apple
 
 Apple TV is a powerful & reliable device.
 There are a few notes in running Apple TV as digital signage player.
-
 **Release notes:**
 
 - Apple does not recommend using Apple TV to play websites. Some website may not display properly, and Apple may remove support for displaying websites in the future. We do not have control over Apple's roadmap.

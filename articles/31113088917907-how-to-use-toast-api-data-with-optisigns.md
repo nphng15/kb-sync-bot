@@ -34,7 +34,9 @@ To get started with integrating a Toast API with OptiSigns, we need the followin
 
 Refer to Toast's documentation [here](https://doc.toasttab.com/doc/devguide/portalHowToBuildAToastIntegration.html) for further details.
 
-> **NOTE**To read data from Toast's API, you need [**Toast Standard API access**](https://doc.toasttab.com/doc/devguide/devApiAccessUserGuide.html)**.**This usually comes with an additional charge (to Toast) of $25/month per location.
+> **NOTE**
+>
+> To read data from Toast's API, you need [**Toast Standard API access**](https://doc.toasttab.com/doc/devguide/devApiAccessUserGuide.html)**.**This usually comes with an additional charge (to Toast) of $25/month per location.
 
 ## Step 2: Authentication for Toast API
 

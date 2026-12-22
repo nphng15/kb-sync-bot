@@ -48,7 +48,7 @@ Let's go through each section of the configuration:
 1. **serialNo:** Serial number of the device, you can map this to a variable from your MDM.
 2. **accountId:** This is your OptiSigns Account ID, you need to enter it manually.
 
-Account ID can be found inside the OptiSigns portal, by visiting the[**Screens tab**](https://app.optisigns.com/app/screenManagement)→ Finding the screen you'd like→ Clicking **Edit** → Click **Advanced** → Click **More** → Click on the "**i**" button
+Account ID can be found inside the OptiSigns portal, by visiting the [**Screens tab**](https://app.optisigns.com/app/screenManagement) → Finding the screen you'd like→ Clicking **Edit** → Click **Advanced** → Click **More** → Click on the "**i**" button
 
 ![OptiSigns Edit Screen dialog with the 'i' info button at the bottom highlighted, shown magnified below the dialog.](https://support.optisigns.com/hc/article_attachments/55640659831571)
 

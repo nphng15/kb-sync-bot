@@ -87,7 +87,7 @@ Toggle this open or closed. These settings will be reflected in the Preview on t
 
 ![Advanced section with Time Range, Slot spacing, Show Location, Auto Scroll, Time Format, Weather, Timezone, Language](https://support.optisigns.com/hc/article_attachments/55981268270739)
 
-- **Time Range-** Choose the range of time you want to display. By default, it is set to **Full Day**, and you can choose **8AM - 5PM**, **9AM - 5PM**, or **Custom**. This will let you fine-tune the times you wish to actually show your calendar.
+- **Time Range -** Choose the range of time you want to display. By default, it is set to **Full Day**, and you can choose **8AM - 5PM**, **9AM - 5PM**, or **Custom**. This will let you fine-tune the times you wish to actually show your calendar.
 - **Slot spacing -** Changes the spacing of the slots within the calendar.
 - **Show Location -** Show the location of your calendar's event.
 - **Auto Scroll -** By default, the calendar will focus the display of events on current local time or your set time zone time. This can be less helpful if you anticipate viewers to be able to see all event activities of your calendar.

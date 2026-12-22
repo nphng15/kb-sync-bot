@@ -26,7 +26,7 @@ This covers the side menu for various OptiSigns devices.
 - **Keep on top timeout:**Set the timeout rate for how long it takes before the app is relaunched.
 - **Keep Awake**: Keep the screen awake in case the screen is accidentally closed.
 - **Orientation**: Rotate your device screen as landscape or Rotate 90/ 180/ 270 degrees.
-- **UnpairDevice**: Unpair the device and remove it from the server.
+- **Unpair Device**: Unpair the device and remove it from the server.
 - **Re-start Time**: Restart OptiSigns app on your device. This feature clears the memory and has a fresh start.
 
 ![optisigns android stick side menu 2](https://support.optisigns.com/hc/article_attachments/41022492510099)
@@ -78,7 +78,7 @@ If using Android TV remote, press the left key on your D-Pad to open the side me
 - **Keep on top**: Relaunch the app in case accidentally closed.
 - **Keep Awake**: Keep the TV awake in case accidentally closed the TV screen.
 - **Orientation**: Rotate your device screen as landscape or Rotate 90/ 180/ 270 degrees.
-- **UnpairDevice**: Unpair the device and remove it from the server.
+- **Unpair Device**: Unpair the device and remove it from the server.
 - **Re-start Time**: Restart OptiSigns app on your device. This feature clears the memory and has a fresh start.
 
 Advance Option
@@ -109,7 +109,7 @@ Press Enter on your keyboard or Click the three-bar button on the top right of a
 - **AutoStart**: Autostart OptiSigns app on the device startup
 - **Fullscreen on Startup**:  Starts OptiSigns app in fullscreen
 - **Mute**: Eliminate the sound on your device
-- **CalibrateDisplay**: If you see black area on your screen or your content bleed over the edge of your TV, you can calibrate by using this option.
+- **Calibrate Display**: If you see black area on your screen or your content bleed over the edge of your TV, you can calibrate by using this option.
 
 Advanced Options
 
@@ -130,7 +130,7 @@ Click the three-bar button on the top right of a screen, then your screen will p
 ![chromeos side menu](https://support.optisigns.com/hc/article_attachments/360094616653)
 
 - **Exit**: Exit OptiSign app
-- **UnpairDevice**: Unpair the device and remove it from the server
+- **Unpair Device**: Unpair the device and remove it from the server
 - **Refresh**: Reload or update assets or playlists from the server
 - **Orientation**: Set your device screen as landscape or Rotate 90/ 180/ 270 degrees
 - **Mute**: Eliminate the sound on your device

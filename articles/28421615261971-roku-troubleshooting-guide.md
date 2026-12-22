@@ -4,7 +4,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku
 
 ### IMPORTANT NOTE (Updated 12/26):
 
-**OptiSigns app version 1.1.19*can no longer be unpaired from the screen directly**.* **To unpair the screen, follow these instructions.**
+**OptiSigns app version 1.1.19** ***can no longer be unpaired from the screen directly**.* **To unpair the screen, follow these instructions.**
 
 Go to the OptiSigns portal **Screens** page and click the **Three Dot Icon** next to the screen:
 ![](https://support.optisigns.com/hc/article_attachments/58592705238931)

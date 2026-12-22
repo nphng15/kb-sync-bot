@@ -80,7 +80,9 @@ The news wall then reads SharePoint as that person. It keeps working until that 
 
 ![Direct Login selected, showing the Sign in with Microsoft button](https://support.optisigns.com/hc/article_attachments/55451544297619)
 
-> **NOTE**Sign in with an account that can already open the site. Direct Login grants OptiSigns no access the person does not already have.
+> **NOTE**
+>
+> Sign in with an account that can already open the site. Direct Login grants OptiSigns no access the person does not already have.
 
 Skip to **Test the connection**.
 
@@ -127,7 +129,9 @@ Add either of these, depending on what your organization's policy allows:
 
 ![Azure API permissions with Microsoft Graph Sites.Read.All added as an application permission](https://support.optisigns.com/hc/article_attachments/55453702633107)
 
-> **NOTE**If you choose `Sites.Selected`, the permission alone is not enough — the application must also be granted access to the particular site you want to display, which your Microsoft administrator does per site. Without it, **Test Connection** reports that the Service Principal authenticated but has no access to that site.
+> **NOTE**
+>
+> If you choose `Sites.Selected`, the permission alone is not enough — the application must also be granted access to the particular site you want to display, which your Microsoft administrator does per site. Without it, **Test Connection** reports that the Service Principal authenticated but has no access to that site.
 
 Still on **API permissions**, select **Grant admin consent for <your organization>**. The **Status** column must read **Granted** before the connection will work.
 
@@ -137,7 +141,9 @@ Now pick your Service Principal from **Select the Service Principal Integration*
 
 ![The Select the Service Principal Integration field with an integration chosen](https://support.optisigns.com/hc/article_attachments/55450695938195)
 
-> **NOTE**Integrations belong to a **Teamspace**. The list shows the Service Principals saved on the team that owns this news wall — if yours is missing, check which team you created it on. When the team has none saved, the app shows **Set up a Service Principal integration for this team** instead of the list, and **Save** stays disabled.
+> **NOTE**
+>
+> Integrations belong to a **Teamspace**. The list shows the Service Principals saved on the team that owns this news wall — if yours is missing, check which team you created it on. When the team has none saved, the app shows **Set up a Service Principal integration for this team** instead of the list, and **Save** stays disabled.
 
 ## Test the connection
 
@@ -164,7 +170,9 @@ Open the **Appearance** section of the configuration dialog.
 - **Show Banner Image** - When checked, will show each post's banner image.
 - **Company Logo** - Lets you upload your company logo to be shown alongside each post.
 
-> **NOTE**Two of the color pickers depend on **Display Mode** as well as **Theme**. **Accent Colour** is hidden in **Single Post**, and **Secondary Color** is hidden in both **Single Post** and **Modern**.
+> **NOTE**
+>
+> Two of the color pickers depend on **Display Mode** as well as **Theme**. **Accent Colour** is hidden in **Single Post**, and **Secondary Color** is hidden in both **Single Post** and **Modern**.
 
 ## Post settings
 

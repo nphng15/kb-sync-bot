@@ -19,7 +19,9 @@ Let's get started.
 - An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
 - A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
 
-> **NOTE**MustHaveMenus now requires a paid **Pro** plan to share links to your designs. If you don't have one, you can use OptiSigns' free [menu board templates](https://canvas.optisigns.com/) and [POS integrations instead (requires OptiSigns Pro Plus plan or above)](https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync).
+> **NOTE**
+>
+> MustHaveMenus now requires a paid **Pro** plan to share links to your designs. If you don't have one, you can use OptiSigns' free [menu board templates](https://canvas.optisigns.com/) and [POS integrations instead (requires OptiSigns Pro Plus plan or above)](https://support.optisigns.com/hc/en-us/articles/31860170199955-Integrating-Point-of-Sale-POS-Systems-to-Build-Digital-Menu-Boards-with-OptiSync).
 
 ## Creating a MustHaveMenus App
 

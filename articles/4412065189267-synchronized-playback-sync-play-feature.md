@@ -26,7 +26,7 @@ To use the Sync Play feature, just select the screens you want to enable this fe
 
 ### 2. Open the side menu of the OptiSigns app on your screen. Go to the Sync Play Timeserver.
 
-####
+![](https://support.optisigns.com/hc/article_attachments/15527897797651)
 
 2-1. Set 1 device to **Server** in the Sync Play Timeserver.
 

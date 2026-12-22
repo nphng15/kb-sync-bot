@@ -14,17 +14,21 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/43657735780627-User
 
 Using OptiSigns, it’s possible to create a sophisticated setup for your OptiSigns portal to manage users, permissions, and screens. Securely configuring the OptiSigns portal to your needs during the initial onboarding process can save time and prevent issues down the line.
 
-> **NOTE**These User Management options discussed here are only available to [**Pro Plus subscribers or above**](https://www.optisigns.com/pricing)**.**
+> **NOTE**
+>
+> These User Management options discussed here are only available to [**Pro Plus subscribers or above**](https://www.optisigns.com/pricing)**.**
 
 Here, we’ll be providing a practical example of how a restaurant chain might use OptiSigns. In the course of this article, we’ll:
 
 - Create a network of folders to organize our screens based on location;
-- Work with the [**Teams feature**](https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels)to create the appropriate user organizational structure;
-- Use [**Folder Level Security**](https://support.optisigns.com/hc/en-us/articles/360044600474-Advanced-Security-Folder-Level-Security)to restrict to certain users based on their team;
-- Create [**Custom Branding**](https://support.optisigns.com/hc/en-us/articles/1500000485202-Custom-Branding-Settings) for the OptiSigns portal,and [**Enforce Brand Guidelines**](https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines)across your teams
+- Work with the [**Teams feature**](https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels) to create the appropriate user organizational structure;
+- Use [**Folder Level Security**](https://support.optisigns.com/hc/en-us/articles/360044600474-Advanced-Security-Folder-Level-Security) to restrict to certain users based on their team;
+- Create [**Custom Branding**](https://support.optisigns.com/hc/en-us/articles/1500000485202-Custom-Branding-Settings) for the OptiSigns portal, and [**Enforce Brand Guidelines**](https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines) across your teams
 - Fold OptiSigns access into a corporate **SSO** structure
 
-> **IMPORTANT**This article applies to **Account Owners** and **Super Admins**. The steps laid out here cannot be undertaken by anyone with lower permissions (Admin, User, etc.).
+> **IMPORTANT**
+>
+> This article applies to **Account Owners** and **Super Admins**. The steps laid out here cannot be undertaken by anyone with lower permissions (Admin, User, etc.).
 
 ## Identifying the Need
 
@@ -76,7 +80,9 @@ Before we can do that, we’ll need to set up our Teams. Teams act like a bucket
 
 In this example, we’ll want to create a Team for each store location. In addition, we’ll want to set up a Team for any managers of the Los Angeles City/Subregion; California state; and Pacific Region. We’ll then use Folder permissions to restrict access to each nested folder to the appropriate Team. By doing this, only the Account Owner and Super Admins will have access to the full structure.
 
-> **IMPORTANT NOTE**For increased centralization, you can remove Teams at various levels. If you want a 100% centrally managed system with no input outside your IT department, you can skip this step entirely. OptiSigns is extremely flexible and can be configured to any structure you like.
+> **IMPORTANT NOTE**
+>
+> For increased centralization, you can remove Teams at various levels. If you want a 100% centrally managed system with no input outside your IT department, you can skip this step entirely. OptiSigns is extremely flexible and can be configured to any structure you like.
 
 To get started, go to **Account Members** under your user profile.
 
@@ -94,14 +100,16 @@ The following screen will appear:
 
 Here, we’ve named the team after the region, which will be managing all screens in the region. We’ve also written a short description of the team's purpose. We’ll set up the “Number of screens limit” later, once all our screens are set up.
 
-> **IMPORTANT NOTE**There are no such things as “Sub-Teams” in OptiSigns. While it is possible to provide regional managers (in our example) access to all the screens or content under their purview, they WILL NOT be able to manage their users in kind. This can only be done by Super Admins, who can manage Users across teams. Set up your teams accordingly.
+> **IMPORTANT NOTE**
+>
+> There are no such things as “Sub-Teams” in OptiSigns. While it is possible to provide regional managers (in our example) access to all the screens or content under their purview, they WILL NOT be able to manage their users in kind. This can only be done by Super Admins, who can manage Users across teams. Set up your teams accordingly.
 
 Now we’ll proceed to create all our Teams. A basic setup might look something like this:
 
 ![teams setup with admins and users](https://support.optisigns.com/hc/article_attachments/43657735756435)
 A bit about User Roles before we continue:
 
-- **Owner / Super Admin** -Have full access to all teams. Can create teams and access billing. Capable of inviting users to teams, managing all screens, and resetting passwords across multiple teams.
+- **Owner / Super Admin** - Have full access to all teams. Can create teams and access billing. Capable of inviting users to teams, managing all screens, and resetting passwords across multiple teams.
 - **Admin** - Has full access to an individual team. Can invite users to the team, manage the number of screens available per team, and reset passwords for other users.
 - **User** - Can create, edit, and delete all content within the folders they have access to. Can add or remove screens.
 
@@ -109,7 +117,9 @@ The others, we don’t need to worry about for this example. For more on User Ro
 
 For this example, we’ve given Admin access to all our regional and local managers, as well as the store manager. A User has been added to the store as well, who will be able to add content and edit the screens only within that store.
 
-> **NOTE**If you plan to add Users to the platform via SSO, you may skip this step. We’ve created the users above for demonstration purposes.
+> **NOTE**
+>
+> If you plan to add Users to the platform via SSO, you may skip this step. We’ve created the users above for demonstration purposes.
 
 Finally, ***Refresh your browser***. You’ll need to do this before the next step.
 
@@ -161,7 +171,9 @@ Here, we’ve filtered out Eagle Mountain (the other city-level team we’ve set
 
 All the other store locations have been filtered out. If we were to look at another store location, we’d exchange the Cosmos Space Center team for the team corresponding to that store. This way, the people assigned to the lowest level teams will only have access to the single folder that applies to them, but members of “higher level” teams will be able to see all the stores in their respective level.
 
-> **NOTE**Another option: it is possible to restrict folder access to users within the Default Team. This is a good option if you want your regional managers to have more access.
+> **NOTE**
+>
+> Another option: it is possible to restrict folder access to users within the Default Team. This is a good option if you want your regional managers to have more access.
 
 This can be applied across OptiSigns, and it is possible to create similar nesting within the **Files/Assets**, **Playlists**, and **Schedules** area of the Portal:
 
@@ -188,11 +200,11 @@ Once configured, you’re ready to invite users.
 
 ## Adding Users: Via SSO, or Directly Via OptiSigns
 
-To add users via OptiSigns, go back to where you created the Teams. You can **Add** or **Invite** users from here. See [**Managing User Roles**](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles)for more information.
+To add users via OptiSigns, go back to where you created the Teams. You can **Add** or **Invite** users from here. See [**Managing User Roles**](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles) for more information.
 
 However, for our example, our hypothetical restaurant chain wants to enforce SSO via SAML.
 
-To do this, go to our [**SSO & SAML**](https://support.optisigns.com/hc/en-us/sections/26319189062803-SSO-SAML)section and follow the appropriate article. We highly recommend reading our [**SAML best practices**](https://support.optisigns.com/hc/en-us/articles/4407128433299-SAML-integration-strategy-best-practice)article, as well.
+To do this, go to our [**SSO & SAML**](https://support.optisigns.com/hc/en-us/sections/26319189062803-SSO-SAML) section and follow the appropriate article. We highly recommend reading our [**SAML best practices**](https://support.optisigns.com/hc/en-us/articles/4407128433299-SAML-integration-strategy-best-practice) article, as well.
 
 ## Related Articles
 

@@ -38,6 +38,7 @@ or, hover over the item in the playlist and check the checkbox.
 ![Selected playlist items showing the Edit Duration and Remove buttons](https://support.optisigns.com/hc/article_attachments/55401188510483)
 
 > **Remove:** This option will delete selected asset(s) from the playlist.
+>
 > **Edit Duration:** You will be able to customize the duration in seconds for all asset(s).
 
 ## Add Additional Items Into a Playlist
@@ -185,7 +186,7 @@ The available colors are shown below:
 
 ![Playlist menu open with Delete Playlist highlighted](https://support.optisigns.com/hc/article_attachments/55401173037459)
 
-**2.Confirm** the deletion.
+**2. Confirm** the deletion.
 
 ![Delete Playlist confirmation dialog with Cancel and Delete buttons](https://support.optisigns.com/hc/article_attachments/55401188535187)
 

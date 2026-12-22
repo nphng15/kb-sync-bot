@@ -44,7 +44,9 @@ The Trello app settings will open. Fill in the following:
 
 ![Trello form with Name, Type, URL and Update Interval boxed and an arrow pointing down to Save](https://support.optisigns.com/hc/article_attachments/56388438446355)
 
-> **NOTE**The URL must be a **trello.com/b/…** (board) or **trello.com/c/…** (card) link. Any other address shows **Please enter a valid Trello URL** and you won't be able to save.
+> **NOTE**
+>
+> The URL must be a **trello.com/b/…** (board) or **trello.com/c/…** (card) link. Any other address shows **Please enter a valid Trello URL** and you won't be able to save.
 
 To show a single card instead of a board, set **Type** to **Embed** and paste the card's Trello embed code into **Embed Code**.
 

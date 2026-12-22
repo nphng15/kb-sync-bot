@@ -23,7 +23,9 @@ Here are some key features:
 
 Let's get started.
 
-> **NOTE**Folder Permissions options are only available with a [**Pro Plus subscription or higher**](https://www.optisigns.com/pricing).
+> **NOTE**
+>
+> Folder Permissions options are only available with a [**Pro Plus subscription or higher**](https://www.optisigns.com/pricing).
 
 ## Change Folder Permissions
 
@@ -37,7 +39,7 @@ When creating a **New Folder**, simply click **Advanced** to open up the Folder 
 
 ![New folder folder-security](https://support.optisigns.com/hc/article_attachments/44602796060691)
 
-For an existing folder, click the **Three Dots→ Change Permissions** option.
+For an existing folder, click the **Three Dots → Change Permissions** option.
 
 ![change permission on screen folder](https://support.optisigns.com/hc/article_attachments/44602802531219)
 
@@ -65,7 +67,9 @@ Clicking the **blank area** allows you to add a new permission.
 
 As you can see, as the account owner or Super Admin, we have a lot of options. We can give access to everyone on the account, everyone on the team, only Team Admins, individual users, or other teams.
 
-> **IMPORTANT**Users which appear here are ***only users registered on the current team**.* Other users on other teams will not appear.
+> **IMPORTANT**
+>
+> Users which appear here are ***only users registered on the current team**.* Other users on other teams will not appear.
 
 In this case, we'll grant access to our samurai friend Sanjuro here.
 

@@ -12,13 +12,35 @@ You can download the OptiSigns admin app by scanning the QR code on the screen. 
 
 ![mceclip0.png](https://support.optisigns.com/hc/article_attachments/4409602515859)
 
-**2. Open the OptiSigns admin app, login to your account.![mceclip8.png](https://support.optisigns.com/hc/article_attachments/4409612087699)3. Click the menu button on the top left corner.![mceclip1.png](https://support.optisigns.com/hc/article_attachments/4409602666515)4. Click the Setup Wifi button in the side menu.![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4409609111443)5.Select the device that you want to get Wifi configured.**
+**2. Open the OptiSigns admin app, login to your account.**
+
+**![mceclip8.png](https://support.optisigns.com/hc/article_attachments/4409612087699)**
+
+**3. Click the menu button on the top left corner.**
+
+**![mceclip1.png](https://support.optisigns.com/hc/article_attachments/4409602666515)**
+
+**4. Click the Setup Wifi button in the side menu.**
+
+**![mceclip2.png](https://support.optisigns.com/hc/article_attachments/4409609111443)**
+
+**5.Select the device that you want to get Wifi configured.**
 
 It will be Optisigns_Player, if you have not changed the device name in the OS.
 
 After the device is successfully connected, the screen will show it is connected to OptiSigns Admin App.
 
-**![mceclip3.png](https://support.optisigns.com/hc/article_attachments/4409602764563)![mceclip4.png](https://support.optisigns.com/hc/article_attachments/4409605278099)6.Select the Wifi network you want to connect to.![mceclip5.png](https://support.optisigns.com/hc/article_attachments/4409605314195)7.Type in the Wifi password, and click SAVE.![mceclip6.png](https://support.optisigns.com/hc/article_attachments/4409611665555)**
+**![mceclip3.png](https://support.optisigns.com/hc/article_attachments/4409602764563)**
+
+**![mceclip4.png](https://support.optisigns.com/hc/article_attachments/4409605278099)**
+
+**6.Select the Wifi network you want to connect to.**
+
+**![mceclip5.png](https://support.optisigns.com/hc/article_attachments/4409605314195)**
+
+**7.Type in the Wifi password, and click SAVE.**
+
+**![mceclip6.png](https://support.optisigns.com/hc/article_attachments/4409611665555)**
 
 Your OptiSigns Pre-Configured Android Stick should be connected to internet now.
 

@@ -8,7 +8,7 @@ Some companies use [Bonusly](https://support.optisigns.com/bonus.ly) for intern
 
 The first step is to open a website app on your Optisigns account. Here is [how to use Website app](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns).
 
-Within the OptiSigns portal, navigate to **Files/Assets >Apps**.
+Within the OptiSigns portal, navigate to **Files/Assets > Apps**.
 
 ![OptiSigns portal with the Files/Assets tab and the Apps button highlighted](https://support.optisigns.com/hc/article_attachments/55996413535507)
 

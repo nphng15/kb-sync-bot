@@ -23,7 +23,6 @@ Click Google Trends:
 
 ![Add App dialog searched for Google Trends, with an arrow on the Google Trends app card.](https://support.optisigns.com/hc/article_attachments/55460206369043)
 Then go to Google Trends: <https://trends.google.com/>
-
 Find the trends that you want to display on your screen. Then click the Share Embed button:
 ![Google Trends Compare page with an arrow on the embed button above the subregion breakdown.](https://support.optisigns.com/hc/article_attachments/360076676713)
 

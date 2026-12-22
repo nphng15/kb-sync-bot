@@ -10,7 +10,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360046356113-Advanc
 - [Adding or Inviting Users](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles#AddingorInviting)
 - [Managing Users](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles#Managing)
 
-> **NOTE**Role Security is only available to **Pro Plus** plan subscribers or above.
+> **NOTE**
+>
+> Role Security is only available to **Pro Plus** plan subscribers or above.
 
 With OptiSigns, it's possible to control User access by granting various roles. Roles can be assigned, and custom roles created to provide more granular control of user security. For example, you may want someone to contribute content, but not add new screens.
 

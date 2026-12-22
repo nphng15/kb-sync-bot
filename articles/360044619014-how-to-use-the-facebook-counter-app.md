@@ -34,7 +34,6 @@ The Facebook Counter App allows you to register numerous Facebook accounts. If y
 After logging on with Facebook in the Facebook popup window, select the Pages you want OptiSigns to access data to create the Counter.
 
  ![mceclip5.png](https://support.optisigns.com/hc/article_attachments/360061959213)
-
 Click **Next**, then Click **Done**.
 
 Whether you connect a new Facebook page or choose it from an existing on, you'll see the below screen:
@@ -54,7 +53,7 @@ After that, you can enter information for your wall.
 
   ![Show QR Code ticked, with the QR Code dropdown set to Custom](https://support.optisigns.com/hc/article_attachments/55283360530323)
 
-Finally, hit **Save**. You've created a Facebook Counter asset.
+ Finally, hit **Save**. You've created a Facebook Counter asset.
 
 ## Deploying a Facebook Counter App
 

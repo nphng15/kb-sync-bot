@@ -95,7 +95,9 @@ Type a time in seconds or in minutes and seconds, such as `90`, `1:30` or `1m30s
 
 On its own, the video loops back to Start At each time it reaches End At. In a Playlist, it plays only the part you chose, and the Playlist counts just that part toward its length.
 
-> **NOTE**Playback Options does not appear for a live stream, as a live stream has no fixed length.
+> **NOTE**
+>
+> Playback Options does not appear for a live stream, as a live stream has no fixed length.
 
 Now hit **Save**. You'll have created a YouTube app, and it will appear in your **Files/Assets**.
 

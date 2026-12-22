@@ -39,7 +39,7 @@ If none of the Repeater designs resonate with the design you are trying to accom
 1. Open the **Designer app**
 2. Go to **DataSource** →
    Select your custom DataSource → Expand "**Row 1**".
-3. **Draganddrop** the
+3. **Drag and drop** the
    information you want displayed on the Repeater.
 4. Double Click the Repeater to open the editor
 5. Customize your Repeater's design.
@@ -56,7 +56,7 @@ Once your data source is added, it's time to create your design using the Design
 1. 1. Open the Designer app from the Files/Assets page → Apps → Designer
    2. Go to **Repeaters** → Repeater Templates Section → Birthday
    3. Choose a template you'd like to use
-   4. Click the **repeateritem** *(i.e., the element with the names)*→ **Settings** → then "**Replace Data Source**".
+   4. Click the **repeater item** *(i.e., the element with the names)*→ **Settings** → then "**Replace Data Source**".
    5. Click the "**Other Data Source**" arrow → choose your uploaded data source.
    6. Click **Continue**.
    7. Double-click the Repeater item to open it → open the **Data Source** on the left.
@@ -118,7 +118,9 @@ Let's say you're playing this design as a single asset or running it like a slid
 
 Imagine you have a list of employees and their birthdates. You want to keep this list sorted by the upcoming birthdays, and if two employees share the same birthdate, you want to sort their names alphabetically.
 
-Let’s go over the **Step-by-Step Instructions:Step 1**: Open Your Google Sheet. For simplicity, here’s how your data might look:
+Let’s go over the **Step-by-Step Instructions:**
+
+**Step 1**: Open Your Google Sheet. For simplicity, here’s how your data might look:
 
 | **Celebrant Name** | **Birthdate** |
 | --- | --- |
@@ -145,7 +147,7 @@ The formula will immediately sort the data and display the results starting from
 
 1. **={"Celebrant Name", "Birthdate";**
    - **Purpose**: This creates the headers for your sorted data.
-   - **Explanation**: It sets up the column titles "**Celebrant Name**" and "**Birthdate**" at the top of the sorted list. The **semicolon;** tells Google Sheets to display the sorted data below these headers.
+   - **Explanation**: It sets up the column titles "**Celebrant Name**" and "**Birthdate**" at the top of the sorted list. The **semicolon ;** tells Google Sheets to display the sorted data below these headers.
 2. **SORT(A2:B, B2:B, true, A2:A, true)**
    - **A2:B**: This is the range of data you want to sort (including both columns: Celebrant Name and Birthdate).
    - **B2:B**: This specifies the first column to sort by, which is Birthdate.

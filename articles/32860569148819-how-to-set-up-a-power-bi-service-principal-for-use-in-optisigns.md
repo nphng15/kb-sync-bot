@@ -86,7 +86,9 @@ Since we’ve already created an Entra app in Azure, we already have access to t
 
 In this example, the values have been blurred, but on your Azure portal, these should be visible.
 
-The only piece of information you won’t have is the client secret. To get that, click **Manage → Certificates & Secrets → Client Secrets → New Client Secret![how to create new client secret in microsoft azure](https://support.optisigns.com/hc/article_attachments/32860569099411)**
+The only piece of information you won’t have is the client secret. To get that, click **Manage → Certificates & Secrets → Client Secrets → New Client Secret**
+
+**![how to create new client secret in microsoft azure](https://support.optisigns.com/hc/article_attachments/32860569099411)**
 
 Next, set the **Description** and **Expiry**, then click **Add**.
 
@@ -112,7 +114,9 @@ Once all the information is input correctly, hit **Save**. Now your Service Prin
 
 Now we’ll need to configure your Power BI asset in OptiSigns for use with your screens.
 
-In the OptiSigns portal, go to **Files/Assets → Apps → Power BI![how to find powerbi app in optisigns](https://support.optisigns.com/hc/article_attachments/32860569116691)**
+In the OptiSigns portal, go to **Files/Assets → Apps → Power BI**
+
+**![how to find powerbi app in optisigns](https://support.optisigns.com/hc/article_attachments/32860569116691)**
 
 Check **Use Service Principal** and select the service principal you set up in the last step, or whichever service principal you want to use.
 

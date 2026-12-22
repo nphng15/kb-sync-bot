@@ -15,7 +15,9 @@ If your screen shows live content that always needs the internet, such as dashbo
 
 ![OptiSigns screen showing content with a Device is offline badge in the top right corner](https://support.optisigns.com/hc/article_attachments/57195141495955)
 
-> **NOTE**The indicator appears about 1 minute after the connection drops. The delay stops brief network blips from showing it.
+> **NOTE**
+>
+> The indicator appears about 1 minute after the connection drops. The delay stops brief network blips from showing it.
 
 ## What You'll Need
 

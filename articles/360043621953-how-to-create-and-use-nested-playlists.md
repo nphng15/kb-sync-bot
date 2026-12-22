@@ -6,7 +6,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360043621953-How-to
 
 Sometimes, you need to re-use a playlist inside another playlist. This feature is called a nested playlist or sub-playlist.
 
-> **NOTE**Nested Playlists are available to [**Standard plan**](https://www.optisigns.com/pricing)users and above.
+> **NOTE**
+>
+> Nested Playlists are available to [**Standard plan**](https://www.optisigns.com/pricing) users and above.
 
 For example, there may be a need for a common or global playlist that you want for all of your screens but require there to be some exceptions for regional-specific content to also be shown. Nested Playlists allow you to be able to manage that in an organized manner.
 

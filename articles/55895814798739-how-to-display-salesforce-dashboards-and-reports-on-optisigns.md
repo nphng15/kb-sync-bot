@@ -73,7 +73,9 @@ Salesforce image also requires **Slack for Salesforce** and **CRM Analytics for 
 
 Go to **Setup**, then **Slack Apps Setup**. In section 2, review and accept the terms and conditions. In section 3, enable **CRM Analytics for Slack** — it has its own page, so open it and click **Agree and enable Slack integration**.
 
-> **NOTE**You do not have to use Slack, and nobody needs a Slack account. The apps only have to be enabled in your org.
+> **NOTE**
+>
+> You do not have to use Slack, and nobody needs a Slack account. The apps only have to be enabled in your org.
 
 ## Who Does What in Salesforce
 

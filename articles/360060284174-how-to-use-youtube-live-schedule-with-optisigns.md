@@ -8,9 +8,12 @@ A church has scheduled a video to go live on Sunday morning at 9 o'clock through
 
 Putting YouTube Live Schedule on your digital signs screens is easy with OptiSigns.
 You just need to copy the YouTube channel link and paste in the YouTube Live Schedule app and select the schedule.
-**Note: To use the app, Youtube Channel URL is required. The format is like belowhttps://www.youtube.com/channel/Your-Channel-IdTo get your channel Id, go to the about page of your channel, click on share channel and copy channel Id.![](https://support.optisigns.com/hc/article_attachments/29017347776531)**
+**Note: To use the app, Youtube Channel URL is required. The format is like below**
 
-##
+**https://www.youtube.com/channel/Your-Channel-Id**
+**To get your channel Id, go to the about page of your channel, click on share channel and copy channel Id.**
+
+**![](https://support.optisigns.com/hc/article_attachments/29017347776531)**
 
 ## Let's jump in and get started:
 
@@ -77,7 +80,7 @@ Say you want your 9AM-11AM event to be schedule every Sunday.
 > - *x **=*** the time you set in the YouTube Live Schedule app
 > - *y =* the time the actual livestream becomes available from YouTube
 >
-> The app checks for live data every 30 seconds at **x**, **x+30,** and **x+60**, *then stops**.***So **x needs to be slightly later than y** (usually 1–2 minutes), otherwise it may miss the live stream.
+> The app checks for live data every 30 seconds at **x**, **x+30,** and **x+60**, *then stops**.*** So **x needs to be slightly later than y** (usually 1–2 minutes), otherwise it may miss the live stream.
 
 For more information about using Schedule, please refer to [Schedule Guide](https://support.optisigns.com/hc/en-us/articles/360016981853).
 

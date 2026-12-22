@@ -18,7 +18,7 @@ You can change owner to another user/admin in OptiSigns by:
 
 - It will pop out a warning message. If you confirm it, please type "**CONTINUE**" and click OK to continue.
 
-### Change Owner Account dialog asking you to type CONTINUE, with Cancel and OK buttons
+![Change Owner Account dialog asking you to type CONTINUE, with Cancel and OK buttons](https://support.optisigns.com/hc/article_attachments/55177302765203)
 
 **Note**:
 

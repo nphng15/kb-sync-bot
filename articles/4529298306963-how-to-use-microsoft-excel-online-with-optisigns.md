@@ -68,7 +68,9 @@ Click **Save**.
 
 **Option 2: Sign in with Microsoft Account**
 
-> **NOTE**As of July 2025, Microsoft has created a limitation which only allows Excel sheets under **1 MB**to be uploaded in this manner. If you have an Excel sheet you'd like to display that is larger than 1 megabyte, we suggest **Option 1**.
+> **NOTE**
+>
+> As of July 2025, Microsoft has created a limitation which only allows Excel sheets under **1 MB**to be uploaded in this manner. If you have an Excel sheet you'd like to display that is larger than 1 megabyte, we suggest **Option 1**.
 
 **![Excel Online form authorized with Microsoft, showing Name, URL with Refresh Data, Customize Display Region and Speed](https://support.optisigns.com/hc/article_attachments/55948786984723)**
 
@@ -108,7 +110,9 @@ Click **Save**.
 You have created an Excel Online.
 Anytime changes are made to the Excel Online workbook, the screens will be updated by the update intervals.
 
-> **IMPORTANT**The total file size for an OptiSigns Excel app **cannot exceed 105 MB** and still display onscreen. This is due to a limitation by Microsoft.
+> **IMPORTANT**
+>
+> The total file size for an OptiSigns Excel app **cannot exceed 105 MB** and still display onscreen. This is due to a limitation by Microsoft.
 
 ### Why does using Excel require giving OptiSigns Admin permission to use?
 

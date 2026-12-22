@@ -16,7 +16,9 @@ If automatic activation fails, follow these steps to manually install & activate
 - Your device has an active network connection.
 - You have the authorization and privileges to install apps and background services on your device.
 
-> **NOTE**The Remote Control feature is only available to subscribers with a **Pro Plusplan or above.**
+> **NOTE**
+>
+> The Remote Control feature is only available to subscribers with a **Pro Plus plan or above.**
 
 ## How to manually install optisigns-remote-agent
 

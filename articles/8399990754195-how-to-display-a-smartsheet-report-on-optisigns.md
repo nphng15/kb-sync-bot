@@ -6,7 +6,9 @@ Smartsheet is a popular SaaS platform for project & work management.
 
 With OptiSigns, you can easily display your Smartsheet reports and dashboards on your screens.
 
-> **NOTE**This app is for displaying shared Smartsheet reports requiring authentication. If your report is published on Smartsheet, it will have a published HTML URL. You can use this URL with our Website or Advanced Website app to display the report.
+> **NOTE**
+>
+> This app is for displaying shared Smartsheet reports requiring authentication. If your report is published on Smartsheet, it will have a published HTML URL. You can use this URL with our Website or Advanced Website app to display the report.
 
 ![A Smartsheet project sheet in Gantt view, showing tasks with status, health and start dates](https://support.optisigns.com/hc/article_attachments/8400032137875)
 

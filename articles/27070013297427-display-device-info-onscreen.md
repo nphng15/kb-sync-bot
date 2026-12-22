@@ -72,7 +72,7 @@ In some cases, you may wish to configure a custom attribute on your device and h
 
 In the example above, we've made an "assetId" field, which is a custom attribute defined on the screen level. These attributes can denote anything - from the asset being displayed to the shop the device is used in. It's all up to you.
 
-To create this, navigate to your **Screens** tab. Find the screen whose attributes you wish to change, then hit **Edit**. You'll be taken to the **Edit Screen** menu. Hit **Advanced →More → Device additional attributes**.
+To create this, navigate to your **Screens** tab. Find the screen whose attributes you wish to change, then hit **Edit**. You'll be taken to the **Edit Screen** menu. Hit **Advanced → More → Device additional attributes**.
 
 ![firefox_hdXgPSnyE2.jpg](https://support.optisigns.com/hc/article_attachments/38883666992659)
 

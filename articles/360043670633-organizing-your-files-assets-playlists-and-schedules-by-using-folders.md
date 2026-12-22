@@ -4,7 +4,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360043670633-Organi
 
 You can create folder to organize your files, assets, playlists and schedules.
 
-If you have a lot of content, creating folders will help you organize them. You can also restrict access to them using [**FolderSecurity**](https://support.optisigns.com/hc/en-us/articles/360044600474-Advanced-Security-Folder-Level-Security).
+If you have a lot of content, creating folders will help you organize them. You can also restrict access to them using [**Folder Security**](https://support.optisigns.com/hc/en-us/articles/360044600474-Advanced-Security-Folder-Level-Security).
 
 To create a new folder for Assets, just click on the "New Folder" button in the Files/Assets tab.
 

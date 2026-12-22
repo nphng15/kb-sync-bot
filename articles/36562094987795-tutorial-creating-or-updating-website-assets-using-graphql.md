@@ -4,7 +4,9 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/36562094987795-Tuto
 
 Using GraphQL, it is possible to create a website asset on OptiSigns.
 
-> **NOTE**At this time, this Mutation is primarily used to create or update Website assets.
+> **NOTE**
+>
+> At this time, this Mutation is primarily used to create or update Website assets.
 
 **1. Creating a New Website Asset**
 
@@ -63,7 +65,9 @@ Updating assets is as simple as running the same Mutation while providing an _id
 
 ![](https://support.optisigns.com/hc/article_attachments/36562091085843)
 
-**Previous Article - [Tutorial: Create, Update, Add, Remove Items from Playlists](https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists)Next Article - [Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36558834998291-Tutorial-Creating-Schedules-and-Adding-Schedule-Items-Using-GraphQL)**
+**Previous Article - [Tutorial: Create, Update, Add, Remove Items from Playlists](https://support.optisigns.com/hc/en-us/articles/4414558295955-Tutorial-Create-Update-Add-Remove-items-from-Playlists)**
+
+**Next Article - [Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36558834998291-Tutorial-Creating-Schedules-and-Adding-Schedule-Items-Using-GraphQL)**
 
 ## Related Articles
 

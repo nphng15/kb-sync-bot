@@ -180,7 +180,9 @@ Here, we’ve changed the repeat frequency from daily to weekly, and the start d
 
 ![](https://support.optisigns.com/hc/article_attachments/36558841549075)
 
-**Previous Article - [Tutorial: Creating or Updating Website Assets Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL)Next Article - [Pagination](https://support.optisigns.com/hc/en-us/articles/4414558369811-Pagination)**
+**Previous Article - [Tutorial: Creating or Updating Website Assets Using GraphQL](https://support.optisigns.com/hc/en-us/articles/36562094987795-Tutorial-Creating-or-Updating-Website-Assets-Using-GraphQL)**
+
+**Next Article - [Pagination](https://support.optisigns.com/hc/en-us/articles/4414558369811-Pagination)**
 
 ## Related Articles
 
