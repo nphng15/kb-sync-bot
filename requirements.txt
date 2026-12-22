@@ -1,0 +1,6 @@
+requests>=2.32
+beautifulsoup4>=4.12
+markdownify>=1.2
+google-genai>=1.50
+tiktoken>=0.8
+python-dotenv>=1.0
