@@ -3,6 +3,8 @@
 Scrapes a public help center, converts it to clean Markdown and keeps a **Gemini File Search store** in
 sync, so a support assistant can answer with cited article URLs.
 
+## Live: https://optibot.ai.studio/
+
 ## Setup and run locally
 
 ```bash
