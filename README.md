@@ -35,7 +35,7 @@ docker build -t kb-sync . && docker run --rm -e API_KEY=... kb-sync    # runs on
 
 ## Sample answer
 
-From `scripts/ask.py` (same system prompt, verbatim). The AI Studio playground has no File Search tool
-(checked 2026-12-22), so a chat there cannot use the uploaded store.
+OptiBot as a Google AI Studio app (**Build**), using the synced store through the `fileSearch` tool; the
+Playground chat itself has no File Search option. `scripts/ask.py` runs the same assistant locally.
 
-<img src="docs/screenshot.png" alt="Assistant answering with cited article URLs" width="700">
+<img src="docs/screenshot.png" alt="OptiBot in AI Studio answering with cited article URLs" width="700">
