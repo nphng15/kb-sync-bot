@@ -2,7 +2,7 @@ name: Daily sync
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # 02:17 UTC daily; off the hour, when GitHub's scheduler is busiest
+    - cron: "0 0 * * *"    # 00:00 UTC = 07:00 in Vietnam, daily; GitHub may start it late
   workflow_dispatch:        # manual run from the Actions tab
 
 permissions:

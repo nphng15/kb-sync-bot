@@ -29,7 +29,7 @@ docker build -t kb-sync . && docker run --rm -e API_KEY=... kb-sync    # runs on
 
 ## Daily job
 
-[GitHub Actions](.github/workflows/daily-sync.yml) runs the container every day at 02:17 UTC.
+[GitHub Actions](.github/workflows/daily-sync.yml) runs the container every day at 07:00 Vietnam time (00:00 UTC).
 **Logs:** [latest run](https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c) ·
 [past runs](https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c/revisions)
 
