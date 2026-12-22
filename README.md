@@ -17,7 +17,7 @@ cp .env.sample .env        # set GEMINI_API_KEY (API_KEY also works)
 .venv/bin/python main.py                                    # scrape + sync, prints a JSON run report
 .venv/bin/python -m bot.export --out articles --limit 30    # scrape to Markdown only, no upload
 .venv/bin/python scripts/ask.py "How do I add a YouTube video?"
-.venv/bin/python -m pytest                                  # 26 tests, no network needed
+.venv/bin/python -m pytest                                  # 30 tests, no network needed
 ```
 
 ## Docker
@@ -64,5 +64,7 @@ Each run prints one JSON line, e.g.
 
 ## Sample answer
 
-<!-- TODO: screenshot of "How do I add a YouTube video?" with cited URLs -->
+Output of `scripts/ask.py`: Gemini with the verbatim system prompt and the synced store. It is used
+instead of the AI Studio chat because Google documents File Search stores as an API-only tool.
+
 ![Assistant answering with citations](docs/screenshot.png)
