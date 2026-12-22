@@ -1,0 +1,8 @@
+2026-12-22 17:52:46,742 INFO bot.scraper: Fetched 399 articles
+2026-12-22 17:52:52,794 INFO bot.export: Wrote 399 Markdown files to articles
+2026-12-22 17:52:53,390 INFO bot.uploader: Using existing file search store fileSearchStores/optibotkb-oxuep1mva5a5 (optibot-kb)
+2026-12-22 17:52:54,016 INFO bot.sync: Plan: 394 new, 0 changed, 5 unchanged, 0 to delete (0 unmanaged docs ignored)
+2026-12-22 18:06:48,787 INFO bot.sync: added=394 updated=0 skipped=5 deleted=0 failed=0
+2026-12-22 18:06:48,787 INFO bot.sync: Embedded 394 files (~1847 chunks) this run; store holds 399 articles (~1886 chunks)
+{"started_at": "2026-12-22T10:52:53+00:00", "finished_at": "2026-12-22T11:06:48+00:00", "store": "fileSearchStores/optibotkb-oxuep1mva5a5", "articles_scraped": 399, "added": 394, "updated": 0, "skipped": 5, "deleted": 0, "failed": 0, "files_embedded": 394, "chunks_embedded_estimate": 1847, "chunks_in_store_estimate": 1886, "chunking": {"max_tokens_per_chunk": 512, "max_overlap_tokens": 128}, "store_document_counts": {"active": 399, "pending": 0, "failed": 0}}
+exit=0
