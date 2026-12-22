@@ -49,12 +49,12 @@ step that straddles a boundary intact. The document `display_name` is the articl
 (not only the first) is cited with its URL. Gemini does not report chunk counts, so the log shows an
 estimate computed locally with the same window rule: **399 files, ≈ 1,886 chunks**.
 
-## Daily job (Railway cron)
+## Daily job (GitHub Actions)
 
-Railway service built from this repo's `Dockerfile`, **Cron Schedule `0 2 * * *`** (02:00 UTC),
-variables `GEMINI_API_KEY`, `GIST_ID`, `GIST_TOKEN`. The container runs `main.py` and exits, as
-Railway cron requires. Railway logs are private, so each run also overwrites a public gist with
-`last_run.log` + `last_run.json`; the gist's **Revisions** tab is the history of past runs.
+[`daily-sync.yml`](.github/workflows/daily-sync.yml) builds the `Dockerfile` and runs the container
+**every day at 02:17 UTC** (or on demand via *Run workflow*). Repo secrets: `GEMINI_API_KEY` and
+`GIST_TOKEN` (`gist` scope only). Actions logs in a private repo need repo access, so each run also
+writes `last_run.log` + `last_run.json` to a gist anyone with the link can open.
 
 **Job logs:** https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c
 (latest run; [revisions](https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c/revisions) = past runs)
