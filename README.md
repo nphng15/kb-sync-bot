@@ -56,7 +56,8 @@ variables `GEMINI_API_KEY`, `GIST_ID`, `GIST_TOKEN`. The container runs `main.py
 Railway cron requires. Railway logs are private, so each run also overwrites a public gist with
 `last_run.log` + `last_run.json`; the gist's **Revisions** tab is the history of past runs.
 
-**Job logs:** <!-- TODO: gist link -->
+**Job logs:** https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c
+(latest run; [revisions](https://gist.github.com/nphng15/19a547b6eeb0a12a6b8774838a7a630c/revisions) = past runs)
 
 Each run prints one JSON line, e.g.
 `{"added": 0, "updated": 2, "skipped": 397, "deleted": 0, "failed": 0, "files_embedded": 2, ...}`
