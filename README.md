@@ -35,6 +35,7 @@ docker build -t kb-sync . && docker run --rm -e API_KEY=... kb-sync    # runs on
 
 ## Sample answer
 
-From `scripts/ask.py`, as Google documents File Search stores for the API only, not the AI Studio chat.
+From `scripts/ask.py` (same system prompt, verbatim). The AI Studio playground has no File Search tool
+(checked 2026-12-22), so a chat there cannot use the uploaded store.
 
 <img src="docs/screenshot.png" alt="Assistant answering with cited article URLs" width="700">
