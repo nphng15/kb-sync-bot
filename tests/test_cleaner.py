@@ -69,3 +69,29 @@ def test_render_article_puts_citation_url_at_top():
     doc = render_article(art)
     assert doc.splitlines()[:3] == ["# Some Title", "", f"Article URL: {PAGE}"]
     assert slug_for(art) == "123-some-title"
+
+
+def test_images_survive_in_headings_and_table_cells():
+    out = md('<h2><strong><img src="/a.png" alt="A"></strong></h2><h3>Text <img src="/b.png" alt="B"></h3>'
+             '<table><tr><td>x</td><td>y</td></tr><tr><td><strong><img src="/c.png" alt="C"></strong></td><td>z</td></tr></table>')
+    base = "https://support.optisigns.com"
+    assert f"\n![A]({base}/a.png)\n" in "\n" + out  # image-only heading is not a heading
+    assert f"### Text ![B]({base}/b.png)" in out
+    assert f"![C]({base}/c.png)" in out
+
+
+def test_empty_headings_and_tables_are_dropped():
+    out = md("<h2> </h2><h2>Real</h2><table><tr><td> </td><td></td></tr></table><p>Body</p>")
+    assert out == "## Real\n\nBody\n"
+
+
+def test_neighbouring_bold_text_keeps_its_spacing():
+    assert md("<p><strong>like below</strong></p><p><strong>https://x.y</strong></p>") \
+        == "**like below**\n\n**https://x.y**\n"
+    assert md("<p><strong>one</strong> <strong>two</strong><strong>three</strong></p>") == "**one twothree**\n"
+    assert md("<p>a<strong> </strong>b</p>") == "a b\n"
+
+
+def test_callout_cells_without_paragraphs_stay_separate():
+    out = md("<table><tr><td>Use Case</td></tr><tr><td>In an office</td></tr></table>")
+    assert out == "> Use Case\n>\n> In an office\n"

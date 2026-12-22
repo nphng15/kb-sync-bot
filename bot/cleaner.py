@@ -52,6 +52,39 @@ def _embed_to_link(soup: BeautifulSoup, tag: Tag, page_url: str) -> None:
     tag.replace_with(p)
 
 
+def _has_content(tag: Tag) -> bool:
+    return bool(tag.get_text(strip=True) or tag.find("img"))
+
+
+def _tidy_bold(soup: BeautifulSoup) -> None:
+    """Drop empty bold tags and join neighbours, which would render as '****'."""
+    for t in soup.find_all(["strong", "b"]):
+        if not _has_content(t):
+            t.unwrap()  # keeps any whitespace or line break it held
+    for t in soup.find_all(["strong", "b"]):
+        if t.parent is None:
+            continue  # already merged into the previous one
+        while True:
+            gap = t.next_sibling
+            has_gap = isinstance(gap, NavigableString) and not gap.strip()
+            other = gap.next_sibling if has_gap else gap
+            if not (isinstance(other, Tag) and other.name in ("strong", "b")):
+                break
+            if has_gap:
+                t.append(gap.extract())
+            for child in list(other.children):
+                t.append(child.extract())
+            other.extract()
+
+
+def _tidy_headings(soup: BeautifulSoup) -> None:
+    for h in soup.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
+        if not _has_content(h):
+            h.decompose()
+        elif not h.get_text(strip=True):
+            h.name = "p"  # an image styled as a heading is not a section title
+
+
 def _flatten_cell(cell: Tag) -> None:
     """Markdown table cells must be one line: turn blocks into inline text."""
     for br in cell.find_all("br"):
@@ -67,6 +100,9 @@ def _flatten_cell(cell: Tag) -> None:
 
 def _convert_tables(soup: BeautifulSoup) -> None:
     for table in soup.find_all("table"):
+        if not _has_content(table):
+            table.decompose()
+            continue
         rows = table.find_all("tr")
         max_cols = max((len(r.find_all(["td", "th"])) for r in rows), default=0)
         if max_cols <= 1:
@@ -74,8 +110,14 @@ def _convert_tables(soup: BeautifulSoup) -> None:
             # blockquote so the text keeps its paragraphs and lists.
             quote = soup.new_tag("blockquote")
             for cell in table.find_all(["td", "th"]):
+                # A block per cell, or bare text of neighbouring cells would fuse.
+                block = soup.new_tag("div")
                 for child in list(cell.children):
-                    quote.append(child.extract())
+                    block.append(child.extract())
+                if not block.find(["p", "ul", "ol", "pre", "table", "div", "blockquote",
+                                   "h1", "h2", "h3", "h4", "h5", "h6"]):
+                    block.name = "p"
+                quote.append(block)
             table.replace_with(quote)
         else:
             for cell in table.find_all(["td", "th"]):
@@ -109,11 +151,15 @@ def _preprocess(html: str, page_url: str) -> BeautifulSoup:
         for inner in h.find_all(["strong", "b", "em", "span"]):
             inner.unwrap()
 
+    _tidy_headings(soup)
+
     _convert_tables(soup)
 
     for name in UNWRAP_TAGS:
         for t in soup.find_all(name):
             t.unwrap()
+    soup.smooth()  # merge text nodes split by unwrapping
+    _tidy_bold(soup)
 
     for t in soup.find_all(True):
         keep = KEEP_ATTRS.get(t.name, set())
@@ -128,6 +174,13 @@ def _preprocess(html: str, page_url: str) -> BeautifulSoup:
     return soup
 
 
+class _Converter(MarkdownConverter):
+    def convert_img(self, el, text, parent_tags):
+        # By default markdownify reduces images in headings and table cells to
+        # their alt text; keep them everywhere.
+        return super().convert_img(el, text, set(parent_tags) - {"_inline"})
+
+
 def _code_language(el: Tag) -> str:
     code = el.find("code")
     classes = code.get("class", []) if code else []
@@ -140,8 +193,6 @@ def _code_language(el: Tag) -> str:
 def _postprocess(md: str) -> str:
     lines = [line.rstrip() for line in md.splitlines()]
     text = "\n".join(lines)
-    text = re.sub(r"\*\*\s*\*\*", "", text)        # empty bold left by stripping
-    text = re.sub(r"^[ \t]*\\?\*\*[ \t]*$", "", text, flags=re.M)
     text = re.sub(r"^>\s*$\n(?=>\s*$)", "", text, flags=re.M)  # stacked empty quote lines
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip() + "\n"
@@ -149,7 +200,7 @@ def _postprocess(md: str) -> str:
 
 def html_to_markdown(html: str, page_url: str = BASE_URL) -> str:
     soup = _preprocess(html, page_url)
-    md = MarkdownConverter(
+    md = _Converter(
         heading_style="ATX",
         bullets="-",
         escape_underscores=False,
